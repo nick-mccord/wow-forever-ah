@@ -83,11 +83,11 @@ The updater installs only what the site's signing key signed. `version.json` car
 - **Changing the site URL:** setup sends the saved passphrase and session cookie only to the site they were saved for. A different site (scheme, host or port) needs the passphrase typed again, and the old cookie is dropped.
 
 - **Private key:** only on the build machine, in the macOS Keychain (generic password, service `forever-ah-signing-key`, account `wow-forever-ah`). `bun updater/keygen.ts` creates it if absent and prints only the public key; it never touches the repo or `dist/`. `addon-package.ts` (run by the server) reads it to sign each `version.json`; with no key it writes an unsigned one and warns, and updaters refuse it. On a non-macOS host, `FOREVER_AH_SIGNING_KEY` (base64 PKCS#8) supplies it instead.
-- **Public key:** `bun run build:updater` derives it from the private key and embeds it in the exe (`--define`); the build refuses to run without one. The build log prints the key(s) the exe trusts.
+- **Public key:** `bun run build:updater` derives it from the private key and embeds it in the exe (`--define`); the build refuses to run without one. The build log prints the key(s) the exe trusts. The same public key is committed at `updater/keys/update-signing.pub` (public by design), which is the only key source for the CI build (`--ci`); a local build warns when its signing key isn't listed there.
 - **Rotating the key** (planned, or after a leak):
   1. Note the current public key (`bun updater/keygen.ts`).
   2. Move the old Keychain item aside (`security delete-generic-password -s forever-ah-signing-key -a wow-forever-ah`, after exporting it if you want a transition), then run `bun updater/keygen.ts` to make the new one.
-  3. Rebuild the exe. For a planned rotation, set `FOREVER_AH_EXTRA_PUBKEYS=<old public key>` so the new exe trusts both. After a leak, don't: the old key must stop working.
+  3. Update `updater/keys/update-signing.pub` (for a planned rotation list both keys), then rebuild the exe. For a planned rotation of a local build, set `FOREVER_AH_EXTRA_PUBKEYS=<old public key>` so the new exe trusts both. After a leak, don't: the old key must stop working.
   4. Restart the server so the next `version.json` is signed with the new key, and ask players to download the new exe and run it once (it replaces its installed copy). Old exes refuse updates signed by the new key, by design; they keep their last good install.
 
 ### How it authenticates
@@ -109,6 +109,8 @@ The dialogs and the shortcut are PowerShell scripts (`updater/gui.ts`) run as `C
 ### Building the exe
 
 `bun run build:updater` (`updater/build.ts`): `bun build --compile --target=bun-windows-x64 --windows-hide-console` into `dist/ForeverAH-Updater.exe` (~82 MB) plus `dist/ForeverAH-Updater.exe.gz` (~38 MB), which the server sends to browsers that accept gzip. It is rebuilt when the updater code changes, not per request or per hour. It needs the signing key (see [Signed updates](#signed-updates)) to embed the public key.
+
+`bun updater/build.ts --ci` is the release build, run only by [`.github/workflows/release-updater.yml`](../.github/workflows/release-updater.yml) on a GitHub-hosted Windows runner for SignPath signing ([CODE_SIGNING_POLICY.md](../CODE_SIGNING_POLICY.md)). It uses Bun's native `--windows-*` flags (no PE patching), embeds only the keys in `updater/keys/update-signing.pub`, sets no default guild site (the setup window asks), writes no `.gz`, and fails if a `updater-v*` tag doesn't match `VERSION` in `updater/run.ts`. Both paths share `updater/build-config.ts` (tested in `test/updater-build.test.ts`).
 
 Icon and metadata: on Windows the build passes Bun's `--windows-icon=updater/icon/forever-f.ico --windows-title=ForeverAH --windows-publisher=ForeverAH --windows-description=... --windows-version=...`. Bun refuses those flags when cross-compiling (bun 1.4.2: "only available when compiling on Windows"), so on macOS `updater/pe-resources.ts` writes the same icon group and VS_VERSIONINFO into the exe's existing `.rsrc` section in place (Bun's own ~270 KB icon makes room; no other section moves) and fixes the PE checksum. The build then checks the result: GUI subsystem, all 7 icon images present byte for byte, product and company name. Checked independently with Python's `pefile` once (resources, version strings, checksum).
 

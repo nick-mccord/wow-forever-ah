@@ -1,0 +1,4 @@
+# Ed25519 public key(s) the ForeverAH updater trusts for version.json signatures (lib/addon-sign.ts).
+# Public by design: raw 32-byte keys, base64, one per line. A planned rotation lists the old and new key.
+# The private key never leaves the maintainer's machine. CI builds embed exactly these keys.
+wM6hO/kCNm/kLma86DwvVZ26Ktw/2Qo0wzh/Yvnxnyc=

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reference copy of the SignPath artifact configuration for release-updater.yml (the live one is set in SignPath).
+     actions/upload-artifact zips the upload, so the root is a zip holding the one exe that gets signed. -->
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <zip-file>
+    <pe-file path="ForeverAH-Updater.exe" product-name="ForeverAH">
+      <authenticode-sign />
+    </pe-file>
+  </zip-file>
+</artifact-configuration>

@@ -158,6 +158,10 @@ research/         design notes from building it (data sources, competitors, UI a
 - Some Forever-only map and instance IDs don't have names yet.
 - The forecaster is a naive 7-day median until there is enough history to backtest it.
 
+## Releases and code signing
+
+The Windows updater (`ForeverAH-Updater.exe`) is built from this repo by a GitHub Actions workflow on GitHub-hosted runners and signed through SignPath Foundation; each signing request is approved by hand. Signed builds and their SHA-256 are attached to GitHub releases tagged `updater-v<version>`. Free code signing provided by SignPath.io, certificate by SignPath Foundation. What is signed, who approves it, and the updater's privacy statement: [CODE_SIGNING_POLICY.md](CODE_SIGNING_POLICY.md).
+
 ## License
 
 Code: MIT, see [LICENSE](LICENSE). Drop-table data from Forever Drop Tables is separately licensed CC BY-SA 4.0 (see attribution above). All test fixtures are synthetic.
