@@ -1,0 +1,16 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson/titles?namespace=profile-forever-us"
+    }
+  },
+  "character": {
+    "key": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson?namespace=profile-forever-us"
+    },
+    "name": "Testy",
+    "id": 1000001,
+    "surname": "Testerson",
+    "slug": "testy-testerson"
+  }
+}

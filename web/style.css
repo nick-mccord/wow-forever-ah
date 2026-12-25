@@ -1,0 +1,190 @@
+:root {
+  --bg: #0f1318; --panel: #161b22; --panel2: #1c232c; --line: #2a333f; --text: #d9e0e8; --muted: #8592a3;
+  --accent: #e0b04a; --up: #5fcf7a; --down: #ef6b6b;
+  --q0: #9d9d9d; --q1: #e8e8e8; --q2: #1eff00; --q3: #3d8fff; --q4: #b664f5; --q5: #ff8000; --q6: #e6cc80;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.muted { color: var(--muted); }
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+header { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 20px; padding: 10px 24px; background: #0b0e12; border-bottom: 1px solid var(--line); }
+.brand { font-weight: 700; color: var(--accent); font-size: 16px; letter-spacing: .3px; }
+nav { display: flex; gap: 4px; }
+nav a { padding: 5px 10px; border-radius: 6px; color: var(--muted); }
+nav a.active { background: var(--panel2); color: var(--text); }
+nav a:hover { text-decoration: none; color: var(--text); }
+#status { margin-left: auto; font-size: 12px; }
+
+.search { position: relative; flex: 0 1 420px; }
+#q { width: 100%; padding: 7px 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; color: var(--text); font-size: 14px; outline: none; }
+#q:focus { border-color: var(--accent); }
+#results { position: absolute; top: 36px; left: 0; right: 0; margin: 0; padding: 4px; list-style: none; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; max-height: 70vh; overflow-y: auto; box-shadow: 0 8px 24px rgba(0,0,0,.5); }
+#results li { display: flex; align-items: center; gap: 8px; padding: 5px 8px; border-radius: 4px; cursor: pointer; }
+#results li.sel { background: var(--panel2); }
+#results .tag { margin-left: auto; font-size: 11px; color: var(--muted); }
+
+main { max-width: 1180px; margin: 0 auto; padding: 20px 24px 60px; }
+h1 { font-size: 22px; margin: 0 0 4px; display: flex; align-items: center; gap: 12px; }
+h2 { font-size: 15px; margin: 26px 0 10px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .6px; }
+.sub { color: var(--muted); margin-bottom: 16px; }
+
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 16px 0; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.stat .k { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; }
+.stat .v { font-size: 17px; margin-top: 2px; font-variant-numeric: tabular-nums; }
+
+table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+th, td { padding: 6px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+th { position: sticky; top: var(--hdr, 53px); z-index: 2; box-shadow: 0 1px 0 var(--line); font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); background: var(--panel2); font-weight: 600; }
+tbody tr:hover { background: #1a2029; }
+tbody tr:last-child td { border-bottom: none; }
+td.rank { color: var(--muted); width: 36px; }
+/* low-reliability rows: fade by colour, not opacity (opacity dropped text to 3.35:1) */
+tr.luck td { color: #9aa6b6; }
+tr.luck td .money .g, tr.luck td .money .s, tr.luck td .money .c, tr.luck td .up, tr.luck td .down { filter: saturate(.6); }
+tr.luck td .it { filter: saturate(.55); }
+tr.luck td .icon { opacity: .75; }
+
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 12px 0 16px; }
+.controls label { display: flex; align-items: center; gap: 6px; color: var(--muted); }
+.controls input[type=number], .controls select { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 5px; padding: 4px 6px; font-size: 13px; }
+.controls input[type=number] { width: 70px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { background: var(--panel); color: var(--muted); border: none; padding: 5px 12px; cursor: pointer; font-size: 13px; }
+.seg button.on { background: var(--panel2); color: var(--text); }
+
+.icon { width: 22px; height: 22px; border-radius: 4px; vertical-align: middle; border: 1px solid #000; background: #1f2630; flex: none; }
+.icon.big { width: 48px; height: 48px; border-radius: 6px; }
+.coin { display: inline-block; width: 22px; height: 22px; border-radius: 50%; vertical-align: middle; background: radial-gradient(circle at 35% 35%, #ffe28a, #c99a2e 70%); border: 1px solid #000; flex: none; }
+.it { display: inline-flex; align-items: center; gap: 7px; }
+.q0 { color: var(--q0); } .q1 { color: var(--q1); } .q2 { color: var(--q2); } .q3 { color: var(--q3); } .q4 { color: var(--q4); } .q5 { color: var(--q5); } .q6 { color: var(--q6); }
+
+.money { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.money .g { color: #f2c94c; } .money .s { color: #c7ced6; } .money .c { color: #d38a52; }
+.up { color: var(--up); } .down { color: var(--down); }
+.pill { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 10px; background: var(--panel2); color: var(--muted); border: 1px solid var(--line); }
+.pill.rel { color: var(--up); border-color: #2c5a37; }
+.pill.lk { color: var(--accent); border-color: #5c4a20; }
+
+.chart { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 8px 4px; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart .axis { stroke: var(--line); }
+.chart text { fill: var(--muted); font-size: 11px; }
+.legend { display: flex; gap: 14px; padding: 4px 8px 6px; font-size: 12px; color: var(--muted); }
+.legend i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; margin-right: 5px; vertical-align: middle; }
+
+#tip { position: fixed; z-index: 50; pointer-events: none; background: #0b0e12; border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; font-size: 12px; box-shadow: 0 6px 18px rgba(0,0,0,.5); }
+#tip .t { color: var(--muted); margin-bottom: 3px; }
+#tip .row { display: flex; justify-content: space-between; gap: 14px; }
+
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 14px; }
+.split > div { min-width: 0; }
+.note { font-size: 12px; color: var(--muted); margin-top: 8px; }
+.ext { color: var(--accent); font-size: 13px; }
+.brand, nav a { white-space: nowrap; }
+#status { max-width: 260px; text-align: right; }
+td .muted .money, td > .muted { white-space: nowrap; }
+@media (max-width: 1000px) { header { gap: 12px; padding: 10px 14px; } #status { display: none; } main { padding: 16px 14px 48px; } }
+
+/* market signals */
+.chart .marker { stroke: var(--accent); stroke-dasharray: 4 4; stroke-width: 1.2; opacity: .8; }
+.chart .marker-label { fill: var(--accent); font-size: 11px; }
+.sell .verdict { font-size: 19px; font-weight: 700; }
+.sell .reason { color: var(--muted); margin: 4px 0 2px; }
+.v-sell { color: var(--up); } .v-split { color: var(--accent); } .v-hold { color: var(--down); } .v-none { color: var(--muted); }
+.stats.tight { margin: 12px 0 6px; }
+.stats.tight .stat { background: var(--panel2); }
+.sellctl { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
+.sellctl label { display: flex; align-items: center; gap: 6px; color: var(--muted); }
+.sellctl input, .evform input, .evform select { background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 5px; padding: 4px 6px; font-size: 13px; }
+.sellctl input { width: 90px; }
+.pill.flag-high { color: var(--up); border-color: #2c5a37; } .pill.flag-cheap { color: var(--down); border-color: #6a2c2c; } .pill.flag-normal { color: var(--muted); }
+.pill.shock-undercut-risk { color: var(--down); border-color: #6a2c2c; } .pill.shock-thin { color: var(--accent); border-color: #5c4a20; }
+.btn { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 5px 12px; cursor: pointer; font-size: 13px; }
+.btn:hover { border-color: var(--accent); }
+.btn.on { border-color: var(--accent); color: var(--accent); }
+.btn.danger { padding: 2px 9px; font-size: 12px; color: var(--down); }
+.evform { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }
+.evform label { display: flex; align-items: center; gap: 6px; color: var(--muted); }
+.evform label.wide input { width: 360px; }
+.note.footer { margin-top: 22px; padding-top: 10px; border-top: 1px solid var(--line); }
+.nowrap { white-space: nowrap; }
+
+/* crafting */
+td > .chips { margin-top: 4px; padding-left: 29px; }
+.chip { display: inline-flex; align-items: center; gap: 4px; margin: 2px 4px 2px 0; padding: 1px 7px 1px 1px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel2); font-size: 11.5px; line-height: 1.3; color: var(--text); white-space: nowrap; vertical-align: middle; }
+.chip:hover { border-color: var(--muted); text-decoration: none; }
+.chip .icon { width: 18px; height: 18px; }
+.chip b { font-size: 11px; font-weight: 700; color: var(--text); }
+.chip .chipname { color: var(--muted); }
+.chip .chipcost { color: var(--muted); opacity: .8; }
+.chip .chipcost::before { content: "· "; }
+.chip.thin .icon { border-color: var(--accent); }
+.chip.miss .icon { border-color: var(--down); opacity: .6; }
+.neg .money, .neg { color: var(--down); }
+.controls input.txt { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 5px; padding: 4px 6px; font-size: 13px; width: 170px; }
+table.craft td { vertical-align: middle; }
+#ctbl { min-width: 0; }
+table.craft th, table.craft td { padding: 6px 7px; }
+table.craft th { letter-spacing: .2px; }
+table.craft { font-size: 13px; }
+th.sortable { cursor: pointer; user-select: none; }
+th.sortable:hover { color: var(--text, #e5e7eb); }
+th[data-sort="asc"]::after { content: " ▲"; }
+th[data-sort="desc"]::after { content: " ▼"; }
+/* round-2 shared contracts: ⓘ tips, sparklines, few-listings badge */
+.info { cursor: help; color: var(--muted); font-size: 12px; margin-left: 4px; }
+.info:focus { outline: 1px solid var(--line); border-radius: 3px; }
+svg.spark { vertical-align: middle; }
+.pill.few { background: #3f3f46; color: #e4e4e7; }
+
+/* table scroller (added by ui/sortable.js): never wider than the page; sticky headers keep working */
+main, .tablewrap { max-width: 100%; }
+.tablewrap { width: 100%; }
+/* Only a table that can't fit scrolls sideways. A scroll container would trap the sticky header (its page-level
+   top offset then pushes the header over row 1), so headers there are plain, and there's no nested vertical box. */
+.tablewrap.scrolls { overflow-x: auto; overflow-y: visible; border-radius: 8px; }
+.tablewrap.scrolls th { position: static; }
+/* Badges sit under sparklines instead of spilling into the next column. */
+td .pill.few { display: block; width: max-content; margin-top: 2px; font-size: 10px; }
+th.sortable:focus-visible, .btn:focus-visible, .seg button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 3px; }
+/* Shared read-only copy (serve.ts --public adds <html class="readonly">): no write controls, no private lists. */
+html.readonly .wstar, html.readonly #star, html.readonly .watchctl, html.readonly #runlog, html.readonly h2:has(+ #runlog),
+html.readonly #evf, html.readonly h2:has(+ #evf), html.readonly button[data-delids], html.readonly a[data-nav="watch"] { display: none !important; }
+.chips, td.chips { white-space: normal; display: flex; flex-wrap: wrap; min-width: 480px; max-width: 640px; }
+
+/* Phone widths: the nav scrolls sideways inside itself instead of widening the page, and the header
+   stacks brand+nav over a full-width search so it stays two short rows. */
+nav { min-width: 0; overflow-x: auto; scrollbar-width: none; }
+nav::-webkit-scrollbar { display: none; }
+@media (max-width: 700px) {
+  header { flex-wrap: wrap; gap: 6px 10px; padding: 8px 12px; }
+  header nav { flex: 1 1 0; }
+  header .search { flex: 1 1 100%; }
+  main { padding: 12px 10px 40px; }
+  .controls { gap: 8px 12px; }
+  .chips, td.chips { min-width: 0; }
+  .evform label.wide input { width: 100%; }
+}
+.chart .marker-label.cluster { cursor: help; text-decoration: underline dotted; pointer-events: all; }
+
+/* Header at half-screen widths: the nav never shrinks (it used to shrink behind a hidden scrollbar, so tabs like
+   Candidate and Watchlist vanished under the search box). When everything doesn't fit, the header wraps and the
+   search drops to its own line; on very narrow screens the nav wraps too. */
+header { flex-wrap: wrap; row-gap: 8px; }
+nav { flex: 0 0 auto; flex-wrap: wrap; overflow: visible; min-width: auto; }
+.search { flex: 1 1 260px; min-width: 220px; max-width: 420px; }
+/* Header Feedback button and dialog (web/ui/feedback.js). */
+.fb-open { flex: 0 0 auto; margin-left: auto; background: transparent; border: 1px solid var(--accent); color: var(--accent); border-radius: 6px; padding: 4px 10px; font: inherit; font-size: 13px; cursor: pointer; }
+.fb-open:hover { background: var(--accent); color: #111; }
+dialog#fb { width: min(92vw, 460px); border: 1px solid #333; border-radius: 10px; background: #16181d; color: inherit; padding: 18px; }
+dialog#fb::backdrop { background: rgba(0, 0, 0, .55); }
+.fb-form h2 { margin: 0 0 4px; } .fb-form p { margin: 0 0 10px; font-size: 13px; }
+.fb-form textarea, .fb-form input { width: 100%; box-sizing: border-box; background: #0f1114; color: inherit; border: 1px solid #333; border-radius: 6px; padding: 8px; font: inherit; margin-bottom: 8px; }
+.fb-row { display: flex; gap: 8px; align-items: center; } .fb-row span { flex: 1; font-size: 13px; }
+.fb-row button { font: inherit; padding: 5px 12px; border-radius: 6px; border: 1px solid #444; background: #22252b; color: inherit; cursor: pointer; }
+.fb-row button.on { border-color: var(--accent); color: var(--accent); }

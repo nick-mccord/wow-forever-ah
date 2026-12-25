@@ -1,0 +1,47 @@
+/* Lane-owned styles: item-mob pages. */
+
+/* Sell card */
+.sell .verdict-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.sell .verdict { font-size: 22px; cursor: help; }
+.sell .pill.conf { font-size: 11px; text-transform: uppercase; letter-spacing: .4px; }
+.sell .evidence { margin: 8px 0 0; padding-left: 18px; font-size: 13px; color: var(--muted); }
+.sell .evidence li { margin: 1px 0; }
+
+.sell .evidence li.ev-suspect { color: #f87171; }
+h2 .pill { text-transform: none; letter-spacing: 0; font-weight: 500; vertical-align: 1px; margin-left: 6px; cursor: help; }
+.pill.ev-next { color: #e0b04a; border-color: #5c4a20; }
+
+/* Tables never push the page sideways */
+
+/* Sold-per-snapshot bars under the price chart */
+.sold-chart { margin-top: 6px; }
+.sold-chart.sold-empty { padding: 10px 14px; font-size: 13px; }
+
+/* Hour-of-week heatmap */
+.heatmap { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.hm-progress { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); margin-bottom: 8px; cursor: help; flex-wrap: wrap; }
+.hm-bar { display: inline-block; width: 140px; height: 6px; background: var(--panel2); border-radius: 3px; overflow: hidden; }
+.hm-bar i { display: block; height: 100%; }
+.hm-grid { display: grid; grid-template-columns: 30px repeat(24, minmax(10px, 1fr)); gap: 2px; max-width: 760px; }
+.hm-cell { height: 16px; border-radius: 2px; cursor: crosshair; }
+.hm-cell:hover { outline: 1px solid var(--text); }
+.hm-day, .hm-hr { font-size: 10px; color: var(--muted); line-height: 16px; }
+.hm-hr { text-align: left; }
+.hm-preview .hm-grid { filter: saturate(.6); }
+.hm-legend { font-size: 11px; margin-top: 6px; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.hm-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-left: 6px; }
+
+/* Mob page */
+.stat .k [data-info] { cursor: help; }
+td.spark-cell { padding-top: 2px; padding-bottom: 2px; }
+
+/* Log a run */
+.runlog .runrow { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 6px 0; }
+.runlog label { display: flex; align-items: center; gap: 6px; color: var(--muted); }
+.runlog input { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 5px; padding: 4px 6px; font-size: 13px; }
+.runlog input[type=number] { width: 72px; }
+.runlog .lootgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 4px 16px; margin: 8px 0; max-height: 220px; overflow-y: auto; }
+.runlog .loot { justify-content: space-between; }
+.runlog .loot span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.runlog .btn { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 5px; padding: 4px 12px; cursor: pointer; }
+.runlist { margin: 4px 0 0; padding-left: 18px; font-size: 13px; color: var(--muted); }

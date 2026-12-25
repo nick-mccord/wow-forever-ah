@@ -1,0 +1,22 @@
+/* Lane-owned styles: rank-craft pages. */
+.cart { background: none; border: 0; cursor: pointer; padding: 0 2px; font-size: 12px; opacity: .6; }
+.cart:hover { opacity: 1; }
+table.craft tbody > tr[data-i] { cursor: pointer; }
+.spark-cell { white-space: nowrap; }
+tr.shoprow > td { background: var(--panel2); cursor: default; }
+.shopbox { padding: 6px 4px; }
+.shopbox label { display: inline-block; margin-bottom: 6px; }
+.shopn { width: 5em; }
+table.shop { width: auto; min-width: 420px; }
+table.shop tfoot td { font-weight: 600; border-top: 1px solid var(--line); }
+.controls .info { margin-left: 2px; margin-right: 6px; }
+.ahnow { font-size: 11px; color: var(--muted); white-space: nowrap; font-weight: 400; }
+.pill.anom { font-size: 10px; cursor: help; }
+p.anom-callout { margin: 4px 0 10px; }
+.range { font-size: 11px; color: var(--muted); white-space: nowrap; font-weight: 400; }
+/* Dungeon clear rows on the farm ranking */
+.linkish { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; font: inherit; text-align: left; }
+.linkish:hover { text-decoration: underline; }
+.dg-detail td { background: var(--panel2); }
+.dg-detail-body ul { margin: 4px 0; padding-left: 1.2em; }
+.dg-detail-body li { margin: 3px 0; }

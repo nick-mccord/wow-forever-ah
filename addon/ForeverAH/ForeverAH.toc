@@ -1,0 +1,22 @@
+## Interface: 16001
+## Title: ForeverAH
+## Notes: Auction house prices for WoW: Forever in your tooltips, from hourly full AH scans, plus a posting price helper.
+## Author: nick-mccord
+## Version: 0.1.0
+## SavedVariables: ForeverAHDB
+## X-License: MIT
+## X-Website: https://github.com/nick-mccord/wow-forever-ah
+
+# Interface number: a best guess. WoW: Forever reports client build 1.60.1, and WoW encodes x.y.z as
+# x*10000 + y*100 + z, so 1.60.1 -> 16001 (Classic Era 1.15.7 is 11507 by the same rule). Check in game with
+#   /dump select(4, GetBuildInfo())
+# and put that number on the Interface line if it differs (or tick "Load out of date AddOns").
+
+Data.lua
+Util.lua
+Suggest.lua
+SuggestCases.lua
+AHAdapter.lua
+Tooltip.lua
+Panel.lua
+Core.lua

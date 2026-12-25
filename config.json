@@ -1,0 +1,11 @@
+{
+  "rulesetId": 1,
+  "rulesetName": "PvP",
+  "faction": "Horde",
+  "houseIds": [
+    113
+  ],
+  "houseConfirmed": true,
+  "timeZone": "UTC",
+  "note": "Example values. To check a house ID, compare a few common item prices with what the auction house shows in game."
+}

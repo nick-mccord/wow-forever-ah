@@ -1,0 +1,21 @@
+/* Lane-owned styles: watchlist + item-page watch controls. */
+.nav-badge { display: inline-block; min-width: 16px; margin-left: 5px; padding: 0 5px; border-radius: 9px; background: var(--panel2); border: 1px solid var(--line); color: var(--accent); font-size: 11px; text-align: center; line-height: 16px; }
+.nav-badge[hidden] { display: none; }
+table.wlt { font-size: 13px; }
+table.wlt td.num { white-space: nowrap; }
+tr.wl-alert td { background: rgba(224, 176, 74, 0.09); }
+.pill.wl-hit { color: var(--accent); border-color: #5c4a20; }
+.wl-target, .wl-note, .watch-target { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 5px; padding: 3px 6px; font-size: 13px; }
+.wl-note { width: 100%; min-width: 90px; }
+.wl-target.bad, .wl-note.bad, .watch-target.bad { border-color: var(--down); }
+.wl-rm { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 14px; }
+.wl-rm:hover { color: var(--down); }
+.star { background: none; border: none; cursor: pointer; font-size: 22px; line-height: 1; padding: 0 8px 0 0; color: var(--muted); vertical-align: 1px; }
+.star.on { color: var(--accent); }
+.star:disabled { opacity: .4; cursor: default; }
+.sellctl .watchctl { display: inline-flex; margin-left: 14px; }
+.wstar { background: none; border: none; cursor: pointer; font-size: 14px; line-height: 1; padding: 0 4px 0 0; color: var(--muted); opacity: .55; vertical-align: 0; }
+.wstar:hover, .wstar:focus-visible { opacity: 1; color: var(--text); }
+.wstar.on { color: var(--accent); opacity: 1; }
+.wstar:disabled { opacity: .3; cursor: default; }
+.sw { display: inline-flex; align-items: center; max-width: 100%; vertical-align: middle; }

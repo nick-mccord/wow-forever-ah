@@ -1,0 +1,1364 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/data/wow/talent-tree/1112/playable-specialization/8?namespace=static-1.60.1_70399-forever-us"
+    }
+  },
+  "id": 1112,
+  "playable_class": {
+    "key": {
+      "href": "https://us.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Mage",
+    "id": 8
+  },
+  "playable_specialization": {
+    "key": {
+      "href": "https://us.api.blizzard.com/data/wow/playable-specialization/8?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Fire",
+    "id": 8
+  },
+  "name": "Fire",
+  "media": {
+    "key": {
+      "href": "https://us.api.blizzard.com/data/wow/media/talent-tree/1112/playable-specialization/8?namespace=static-1.60.1_70399-forever-us"
+    }
+  },
+  "spec_talent_nodes": [
+    {
+      "id": 105796,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135326?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Incineration",
+              "id": 135326
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/18459?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Incineration",
+                "id": 18459
+              },
+              "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 2%.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135326?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Incineration",
+              "id": 135326
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/18459?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Incineration",
+                "id": 18459
+              },
+              "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 4%.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135326?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Incineration",
+              "id": 135326
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/18459?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Incineration",
+                "id": 18459
+              },
+              "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 6%.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 4,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135326?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Incineration",
+              "id": 135326
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/18459?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Incineration",
+                "id": 18459
+              },
+              "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 8%.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 5,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135326?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Incineration",
+              "id": 135326
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/18459?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Incineration",
+                "id": 18459
+              },
+              "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 10%.",
+              "cast_time": "Passive"
+            }
+          }
+        }
+      ],
+      "display_row": 1,
+      "display_col": 8,
+      "raw_position_x": 5620,
+      "raw_position_y": 2130
+    },
+    {
+      "id": 105795,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135325?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Accelerant",
+              "id": 135325
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11069?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Accelerant",
+                "id": 11069
+              },
+              "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.1 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135325?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Accelerant",
+              "id": 135325
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11069?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Accelerant",
+                "id": 11069
+              },
+              "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.2 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135325?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Accelerant",
+              "id": 135325
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11069?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Accelerant",
+                "id": 11069
+              },
+              "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.3 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 4,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135325?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Accelerant",
+              "id": 135325
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11069?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Accelerant",
+                "id": 11069
+              },
+              "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.4 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 5,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135325?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Accelerant",
+              "id": 135325
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11069?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Accelerant",
+                "id": 11069
+              },
+              "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.5 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 1,
+      "display_col": 9,
+      "raw_position_x": 6220,
+      "raw_position_y": 2130
+    },
+    {
+      "id": 105794,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135324?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Ignite",
+              "id": 135324
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11119?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Ignite",
+                "id": 11119
+              },
+              "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 8% of your spell's damage over 4 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135324?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Ignite",
+              "id": 135324
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11119?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Ignite",
+                "id": 11119
+              },
+              "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 16% of your spell's damage over 4 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135324?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Ignite",
+              "id": 135324
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11119?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Ignite",
+                "id": 11119
+              },
+              "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 24% of your spell's damage over 4 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 4,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135324?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Ignite",
+              "id": 135324
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11119?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Ignite",
+                "id": 11119
+              },
+              "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 32% of your spell's damage over 4 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 5,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135324?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Ignite",
+              "id": 135324
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11119?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Ignite",
+                "id": 11119
+              },
+              "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 2,
+      "display_col": 7,
+      "raw_position_x": 5020,
+      "raw_position_y": 2730
+    },
+    {
+      "id": 105793,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135323?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Flame Throwing",
+              "id": 135323
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11100?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Flame Throwing",
+                "id": 11100
+              },
+              "description": "Increases the range of your Fire spells by 3 yards.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135323?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Flame Throwing",
+              "id": 135323
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11100?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Flame Throwing",
+                "id": 11100
+              },
+              "description": "Increases the range of your Fire spells by 6 yards.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 2,
+      "display_col": 8,
+      "raw_position_x": 5620,
+      "raw_position_y": 2730
+    },
+    {
+      "id": 105792,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135322?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Impact",
+              "id": 135322
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11103?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Impact",
+                "id": 11103
+              },
+              "description": "Gives your Fire spells a 3% chance to stun the target for 2 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135322?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Impact",
+              "id": 135322
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11103?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Impact",
+                "id": 11103
+              },
+              "description": "Gives your Fire spells a 7% chance to stun the target for 2 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135322?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Impact",
+              "id": 135322
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11103?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Impact",
+                "id": 11103
+              },
+              "description": "Gives your Fire spells a 10% chance to stun the target for 2 sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 2,
+      "display_col": 9,
+      "raw_position_x": 6220,
+      "raw_position_y": 2730
+    },
+    {
+      "id": 105789,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135319?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Burning Soul",
+              "id": 135319
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11083?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Burning Soul",
+                "id": 11083
+              },
+              "description": "Gives your Fire spells a 23% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 10%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135319?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Burning Soul",
+              "id": 135319
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11083?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Burning Soul",
+                "id": 11083
+              },
+              "description": "Gives your Fire spells a 47% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 20%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135319?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Burning Soul",
+              "id": 135319
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11083?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Burning Soul",
+                "id": 11083
+              },
+              "description": "Gives your Fire spells a 70% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 30%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 3,
+      "display_col": 7,
+      "raw_position_x": 5020,
+      "raw_position_y": 3330
+    },
+    {
+      "id": 105791,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135321?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Flamestrike",
+              "id": 135321
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11108?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Flamestrike",
+                "id": 11108
+              },
+              "description": "Increases the critical strike chance of your Flamestrike spell by 5%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135321?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Flamestrike",
+              "id": 135321
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11108?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Flamestrike",
+                "id": 11108
+              },
+              "description": "Increases the critical strike chance of your Flamestrike spell by 10%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135321?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Flamestrike",
+              "id": 135321
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11108?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Flamestrike",
+                "id": 11108
+              },
+              "description": "Increases the critical strike chance of your Flamestrike spell by 15%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 3,
+      "display_col": 8,
+      "raw_position_x": 5620,
+      "raw_position_y": 3330
+    },
+    {
+      "id": 105790,
+      "unlocks": [
+        105786
+      ],
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135320?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Pyroblast",
+              "id": 135320
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11366?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Pyroblast",
+                "id": 11366
+              },
+              "description": "Hurls an immense fiery boulder that causes 461 to 429 Fire damage and an additional 236 Fire damage over 12 sec.",
+              "cast_time": "6 sec cast",
+              "power_cost": "125 Mana",
+              "range": "35 yd range"
+            }
+          }
+        }
+      ],
+      "display_row": 3,
+      "display_col": 9,
+      "raw_position_x": 6220,
+      "raw_position_y": 3330
+    },
+    {
+      "id": 105797,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135327?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Fire Blast",
+              "id": 135327
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11078?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Fire Blast",
+                "id": 11078
+              },
+              "description": "Reduces the cooldown of your Fire Blast spell by 1 sec and increases its range by 8 yards.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135327?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Fire Blast",
+              "id": 135327
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11078?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Fire Blast",
+                "id": 11078
+              },
+              "description": "Reduces the cooldown of your Fire Blast spell by 2 sec and increases its range by 15 yards.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 3,
+      "display_col": 10,
+      "raw_position_x": 6820,
+      "raw_position_y": 3330
+    },
+    {
+      "id": 105788,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135318?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Scorch",
+              "id": 135318
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11095?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Scorch",
+                "id": 11095
+              },
+              "description": "Your Scorch spell has a 33% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135318?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Scorch",
+              "id": 135318
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11095?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Scorch",
+                "id": 11095
+              },
+              "description": "Your Scorch spell has a 67% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135318?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Scorch",
+              "id": 135318
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11095?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Scorch",
+                "id": 11095
+              },
+              "description": "Your Scorch spell has a 100% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 4,
+      "display_col": 7,
+      "raw_position_x": 5020,
+      "raw_position_y": 3930
+    },
+    {
+      "id": 105787,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135317?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Fire Ward",
+              "id": 135317
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11094?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Fire Ward",
+                "id": 11094
+              },
+              "description": "Causes your Fire Ward to have a 10% chance to reflect Fire spells while active.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135317?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Fire Ward",
+              "id": 135317
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11094?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Fire Ward",
+                "id": 11094
+              },
+              "description": "Causes your Fire Ward to have a 20% chance to reflect Fire spells while active.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 4,
+      "display_col": 8,
+      "raw_position_x": 5620,
+      "raw_position_y": 3930
+    },
+    {
+      "id": 105786,
+      "locked_by": [
+        105790
+      ],
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135316?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Heating Up",
+              "id": 135316
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/400624?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heating Up",
+                "id": 400624
+              },
+              "description": "Non-periodic critical strikes with Fireball, Frostfire Bolt, Fire Blast, and Scorch reduce the cast time of your next Pyroblast cast within 20 sec by 25%, stacking up to 3 times. Fire Blast grants an additional stack every time it deals damage.",
+              "cast_time": "Passive"
+            }
+          }
+        }
+      ],
+      "display_row": 4,
+      "display_col": 9,
+      "raw_position_x": 6220,
+      "raw_position_y": 3930
+    },
+    {
+      "id": 105785,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135315?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Master of Elements",
+              "id": 135315
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/29074?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Master of Elements",
+                "id": 29074
+              },
+              "description": "Your Fire and Frost critical strikes will refund 10% of their base mana cost.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135315?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Master of Elements",
+              "id": 135315
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/29074?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Master of Elements",
+                "id": 29074
+              },
+              "description": "Your Fire and Frost critical strikes will refund 20% of their base mana cost.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135315?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Master of Elements",
+              "id": 135315
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/29074?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Master of Elements",
+                "id": 29074
+              },
+              "description": "Your Fire and Frost critical strikes will refund 30% of their base mana cost.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 4,
+      "display_col": 10,
+      "raw_position_x": 6820,
+      "raw_position_y": 3930
+    },
+    {
+      "id": 105784,
+      "unlocks": [
+        105781
+      ],
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135314?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Critical Mass",
+              "id": 135314
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11115?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Critical Mass",
+                "id": 11115
+              },
+              "description": "Increases the critical strike chance of your Fire spells by 2%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135314?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Critical Mass",
+              "id": 135314
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11115?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Critical Mass",
+                "id": 11115
+              },
+              "description": "Increases the critical strike chance of your Fire spells by 4%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135314?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Critical Mass",
+              "id": 135314
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11115?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Critical Mass",
+                "id": 11115
+              },
+              "description": "Increases the critical strike chance of your Fire spells by 6%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 5,
+      "display_col": 8,
+      "raw_position_x": 5620,
+      "raw_position_y": 4530
+    },
+    {
+      "id": 105783,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135313?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blast Wave",
+              "id": 135313
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11113?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Blast Wave",
+                "id": 11113
+              },
+              "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 193 to 222 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+              "cast_time": "Instant",
+              "power_cost": "215 Mana",
+              "cooldown": "45 sec cooldown"
+            }
+          }
+        }
+      ],
+      "display_row": 5,
+      "display_col": 9,
+      "raw_position_x": 6220,
+      "raw_position_y": 4530
+    },
+    {
+      "id": 105782,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135312?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Fire Power",
+              "id": 135312
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11124?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Fire Power",
+                "id": 11124
+              },
+              "description": "Increases the damage done by your Fire spells by 1% per your Fire effects on the target, up to a maximum increase of 4%. Effects which mix multiple schools of magic do not qualify.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135312?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Fire Power",
+              "id": 135312
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11124?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Fire Power",
+                "id": 11124
+              },
+              "description": "Increases the damage done by your Fire spells by 2% per your Fire effects on the target, up to a maximum increase of 8%. Effects which mix multiple schools of magic do not qualify.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135312?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Fire Power",
+              "id": 135312
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11124?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Fire Power",
+                "id": 11124
+              },
+              "description": "Increases the damage done by your Fire spells by 3% per your Fire effects on the target, up to a maximum increase of 12%. Effects which mix multiple schools of magic do not qualify.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 6,
+      "display_col": 9,
+      "raw_position_x": 6220,
+      "raw_position_y": 5130
+    },
+    {
+      "id": 105781,
+      "locked_by": [
+        105784
+      ],
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135311?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Combustion",
+              "id": 135311
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11129?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Combustion",
+                "id": 11129
+              },
+              "description": "When activated, this spell causes each of your Fire damage spell hits to increase your critical strike chance with Fire damage spells by 10%.  This effect lasts until you have caused 3 non-periodic critical strikes with Fire spells.",
+              "cast_time": "Instant",
+              "power_cost": null,
+              "cooldown": "3 min cooldown"
+            }
+          }
+        }
+      ],
+      "display_row": 7,
+      "display_col": 8,
+      "raw_position_x": 5620,
+      "raw_position_y": 5730
+    }
+  ]
+}

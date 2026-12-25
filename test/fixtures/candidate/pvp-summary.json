@@ -1,0 +1,31 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson/pvp-summary?namespace=profile-forever-us"
+    }
+  },
+  "pvp_map_statistics": [
+    {
+      "world_map": {
+        "name": "Warsong Gulch",
+        "id": 489
+      },
+      "match_statistics": {
+        "played": 4,
+        "won": 3,
+        "lost": 1
+      }
+    }
+  ],
+  "honorable_kills": 250,
+  "character": {
+    "key": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson?namespace=profile-forever-us"
+    },
+    "name": "Testy",
+    "id": 1000001,
+    "surname": "Testerson",
+    "slug": "testy-testerson"
+  },
+  "pvp_rank": 0
+}

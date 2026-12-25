@@ -1,0 +1,8 @@
+/* Item hover card (ui/tooltip.js). Fixed, so it never shifts layout or gets clipped by table scrollers. */
+.itip { position: fixed; left: 0; top: 0; z-index: 50; width: max-content; max-width: 320px; padding: 8px 10px; background: #0b0e13f2; border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 6px 24px #000a; font-size: 12.5px; line-height: 1.45; pointer-events: none; }
+.itip[hidden] { display: none; }
+.itip .tn { font-size: 14px; font-weight: 600; margin-bottom: 2px; }
+.itip .tl { display: flex; justify-content: space-between; gap: 16px; color: var(--text); }
+.itip .tr { text-align: right; white-space: nowrap; }
+.itip .t-green { color: #1eff00; } .itip .t-yellow { color: #ffd100; } .itip .t-red { color: #ff4040; } .itip .t-grey { color: var(--muted); } .itip .t-lightyellow { color: #ffffa0; } .itip .t-gap { height: 6px; }
+.itip .t-ah { margin-top: 6px; padding-top: 5px; border-top: 1px solid var(--line); }

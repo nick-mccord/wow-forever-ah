@@ -1,0 +1,6 @@
+a.ext { font-size: 0.85em; margin-left: 3px; color: var(--muted); white-space: nowrap; }
+a.ext:hover { color: var(--text); text-decoration: none; }
+.whlinks a { margin-right: 6px; }
+footer.sources { margin: 24px 0 0; padding: 12px 24px 24px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+footer.sources a { color: var(--muted); text-decoration: underline; }
+footer.sources .sha code { font-size: 11px; word-break: break-all; }

@@ -1,0 +1,622 @@
+{
+  "data": {
+    "characterData": {
+      "character": {
+        "id": 100000001,
+        "name": "Testy Testerson",
+        "classID": 8,
+        "z3001_dps": {
+          "bestPerformanceAverage": 50,
+          "medianPerformanceAverage": 40,
+          "difficulty": 3,
+          "metric": "dps",
+          "partition": -1,
+          "zone": 3001,
+          "size": 40,
+          "allStars": [
+            {
+              "partition": 1,
+              "spec": "Fire",
+              "points": 100,
+              "possiblePoints": 120,
+              "rank": 4000,
+              "regionRank": 1000,
+              "serverRank": 100,
+              "rankPercent": 50,
+              "total": 9000,
+              "rankTooltip": null
+            }
+          ],
+          "rankings": [
+            {
+              "encounter": {
+                "id": 251084,
+                "name": "Onyxia"
+              },
+              "rankPercent": 50,
+              "medianPercent": 40,
+              "lockedIn": true,
+              "totalKills": 3,
+              "fastestKill": 300000,
+              "allStars": {
+                "points": 50,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": 4000,
+                "regionRank": 1000,
+                "serverRank": 100,
+                "rankPercent": 50,
+                "total": 9000
+              },
+              "spec": "Fire",
+              "bestSpec": "Fire",
+              "bestAmount": 500,
+              "rankTooltip": null,
+              "bestRank": {
+                "rank_id": 8251084,
+                "class": 8,
+                "spec": 2,
+                "per_second_amount": 500,
+                "ilvl": 60,
+                "fight_metadata": 451084
+              }
+            }
+          ]
+        },
+        "z3001_hps": {
+          "bestPerformanceAverage": 25,
+          "medianPerformanceAverage": 15,
+          "difficulty": 3,
+          "metric": "hps",
+          "partition": -1,
+          "zone": 3001,
+          "size": 40,
+          "allStars": [],
+          "rankings": [
+            {
+              "encounter": {
+                "id": 251084,
+                "name": "Onyxia"
+              },
+              "rankPercent": 25,
+              "medianPercent": 15,
+              "lockedIn": true,
+              "totalKills": 3,
+              "fastestKill": 300000,
+              "allStars": {
+                "points": 50,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": 4000,
+                "regionRank": 1000,
+                "serverRank": 100,
+                "rankPercent": 25,
+                "total": 9000
+              },
+              "spec": "Fire",
+              "bestSpec": "Fire",
+              "bestAmount": 100,
+              "rankTooltip": null,
+              "bestRank": {
+                "rank_id": 8251084,
+                "class": 8,
+                "spec": 2,
+                "per_second_amount": 100,
+                "ilvl": 60,
+                "fight_metadata": 451084
+              }
+            }
+          ]
+        },
+        "z3002_dps": {
+          "bestPerformanceAverage": 55,
+          "medianPerformanceAverage": 45,
+          "difficulty": 3,
+          "metric": "dps",
+          "partition": -1,
+          "zone": 3002,
+          "size": 20,
+          "allStars": [
+            {
+              "partition": 1,
+              "spec": "Fire",
+              "points": 100,
+              "possiblePoints": 360,
+              "rank": 4000,
+              "regionRank": 1000,
+              "serverRank": 100,
+              "rankPercent": 55,
+              "total": 9000,
+              "rankTooltip": null
+            }
+          ],
+          "rankings": [
+            {
+              "encounter": {
+                "id": 3337,
+                "name": "Bandalar, Summit Guardian"
+              },
+              "rankPercent": 70,
+              "medianPercent": 60,
+              "lockedIn": true,
+              "totalKills": 5,
+              "fastestKill": 300000,
+              "allStars": {
+                "points": 50,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": 4000,
+                "regionRank": 1000,
+                "serverRank": 100,
+                "rankPercent": 70,
+                "total": 9000
+              },
+              "spec": "Fire",
+              "bestSpec": "Fire",
+              "bestAmount": 500,
+              "rankTooltip": null,
+              "bestRank": {
+                "rank_id": 8003337,
+                "class": 8,
+                "spec": 2,
+                "per_second_amount": 500,
+                "ilvl": 60,
+                "fight_metadata": 203337
+              }
+            },
+            {
+              "encounter": {
+                "id": 3338,
+                "name": "Old Gloomlurker"
+              },
+              "rankPercent": 40,
+              "medianPercent": 30,
+              "lockedIn": true,
+              "totalKills": 2,
+              "fastestKill": 300000,
+              "allStars": {
+                "points": 50,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": 4000,
+                "regionRank": 1000,
+                "serverRank": 100,
+                "rankPercent": 40,
+                "total": 9000
+              },
+              "spec": "Fire",
+              "bestSpec": "Fire",
+              "bestAmount": 500,
+              "rankTooltip": null,
+              "bestRank": {
+                "rank_id": 8003338,
+                "class": 8,
+                "spec": 2,
+                "per_second_amount": 500,
+                "ilvl": 60,
+                "fight_metadata": 203338
+              }
+            },
+            {
+              "encounter": {
+                "id": 3349,
+                "name": "The Wild King"
+              },
+              "rankPercent": null,
+              "medianPercent": null,
+              "lockedIn": true,
+              "totalKills": 0,
+              "fastestKill": 0,
+              "allStars": {
+                "points": 0,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": "-",
+                "regionRank": "-",
+                "serverRank": "-",
+                "rankPercent": "-",
+                "total": 0
+              },
+              "spec": null,
+              "bestSpec": null,
+              "bestAmount": 0,
+              "rankTooltip": null
+            }
+          ]
+        },
+        "z3002_hps": {
+          "bestPerformanceAverage": 28,
+          "medianPerformanceAverage": 18,
+          "difficulty": 3,
+          "metric": "hps",
+          "partition": -1,
+          "zone": 3002,
+          "size": 20,
+          "allStars": [],
+          "rankings": [
+            {
+              "encounter": {
+                "id": 3337,
+                "name": "Bandalar, Summit Guardian"
+              },
+              "rankPercent": 35,
+              "medianPercent": 25,
+              "lockedIn": true,
+              "totalKills": 5,
+              "fastestKill": 300000,
+              "allStars": {
+                "points": 50,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": 4000,
+                "regionRank": 1000,
+                "serverRank": 100,
+                "rankPercent": 35,
+                "total": 9000
+              },
+              "spec": "Fire",
+              "bestSpec": "Fire",
+              "bestAmount": 100,
+              "rankTooltip": null,
+              "bestRank": {
+                "rank_id": 8003337,
+                "class": 8,
+                "spec": 2,
+                "per_second_amount": 100,
+                "ilvl": 60,
+                "fight_metadata": 203337
+              }
+            },
+            {
+              "encounter": {
+                "id": 3338,
+                "name": "Old Gloomlurker"
+              },
+              "rankPercent": 20,
+              "medianPercent": 10,
+              "lockedIn": true,
+              "totalKills": 2,
+              "fastestKill": 300000,
+              "allStars": {
+                "points": 50,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": 4000,
+                "regionRank": 1000,
+                "serverRank": 100,
+                "rankPercent": 20,
+                "total": 9000
+              },
+              "spec": "Fire",
+              "bestSpec": "Fire",
+              "bestAmount": 100,
+              "rankTooltip": null,
+              "bestRank": {
+                "rank_id": 8003338,
+                "class": 8,
+                "spec": 2,
+                "per_second_amount": 100,
+                "ilvl": 60,
+                "fight_metadata": 203338
+              }
+            },
+            {
+              "encounter": {
+                "id": 3349,
+                "name": "The Wild King"
+              },
+              "rankPercent": null,
+              "medianPercent": null,
+              "lockedIn": true,
+              "totalKills": 0,
+              "fastestKill": 0,
+              "allStars": {
+                "points": 0,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": "-",
+                "regionRank": "-",
+                "serverRank": "-",
+                "rankPercent": "-",
+                "total": 0
+              },
+              "spec": null,
+              "bestSpec": null,
+              "bestAmount": 0,
+              "rankTooltip": null
+            }
+          ]
+        },
+        "z3003_dps": {
+          "bestPerformanceAverage": 30,
+          "medianPerformanceAverage": 20,
+          "difficulty": 3,
+          "metric": "dps",
+          "partition": -1,
+          "zone": 3003,
+          "size": 10,
+          "allStars": [
+            {
+              "partition": 1,
+              "spec": "Fire",
+              "points": 100,
+              "possiblePoints": 240,
+              "rank": 4000,
+              "regionRank": 1000,
+              "serverRank": 100,
+              "rankPercent": 30,
+              "total": 9000,
+              "rankTooltip": null
+            }
+          ],
+          "rankings": [
+            {
+              "encounter": {
+                "id": 3483,
+                "name": "Well of Sorrow"
+              },
+              "rankPercent": 30,
+              "medianPercent": 20,
+              "lockedIn": true,
+              "totalKills": 1,
+              "fastestKill": 300000,
+              "allStars": {
+                "points": 50,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": 4000,
+                "regionRank": 1000,
+                "serverRank": 100,
+                "rankPercent": 30,
+                "total": 9000
+              },
+              "spec": "Fire",
+              "bestSpec": "Fire",
+              "bestAmount": 500,
+              "rankTooltip": null,
+              "bestRank": {
+                "rank_id": 8003483,
+                "class": 8,
+                "spec": 2,
+                "per_second_amount": 500,
+                "ilvl": 60,
+                "fight_metadata": 203483
+              }
+            },
+            {
+              "encounter": {
+                "id": 3488,
+                "name": "Umbrinoth"
+              },
+              "rankPercent": null,
+              "medianPercent": null,
+              "lockedIn": true,
+              "totalKills": 0,
+              "fastestKill": 0,
+              "allStars": {
+                "points": 0,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": "-",
+                "regionRank": "-",
+                "serverRank": "-",
+                "rankPercent": "-",
+                "total": 0
+              },
+              "spec": null,
+              "bestSpec": null,
+              "bestAmount": 0,
+              "rankTooltip": null
+            }
+          ]
+        },
+        "z3003_hps": {
+          "bestPerformanceAverage": 15,
+          "medianPerformanceAverage": 5,
+          "difficulty": 3,
+          "metric": "hps",
+          "partition": -1,
+          "zone": 3003,
+          "size": 10,
+          "allStars": [],
+          "rankings": [
+            {
+              "encounter": {
+                "id": 3483,
+                "name": "Well of Sorrow"
+              },
+              "rankPercent": 15,
+              "medianPercent": 5,
+              "lockedIn": true,
+              "totalKills": 1,
+              "fastestKill": 300000,
+              "allStars": {
+                "points": 50,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": 4000,
+                "regionRank": 1000,
+                "serverRank": 100,
+                "rankPercent": 15,
+                "total": 9000
+              },
+              "spec": "Fire",
+              "bestSpec": "Fire",
+              "bestAmount": 100,
+              "rankTooltip": null,
+              "bestRank": {
+                "rank_id": 8003483,
+                "class": 8,
+                "spec": 2,
+                "per_second_amount": 100,
+                "ilvl": 60,
+                "fight_metadata": 203483
+              }
+            },
+            {
+              "encounter": {
+                "id": 3488,
+                "name": "Umbrinoth"
+              },
+              "rankPercent": null,
+              "medianPercent": null,
+              "lockedIn": true,
+              "totalKills": 0,
+              "fastestKill": 0,
+              "allStars": {
+                "points": 0,
+                "possiblePoints": 120,
+                "partition": 1,
+                "rank": "-",
+                "regionRank": "-",
+                "serverRank": "-",
+                "rankPercent": "-",
+                "total": 0
+              },
+              "spec": null,
+              "bestSpec": null,
+              "bestAmount": 0,
+              "rankTooltip": null
+            }
+          ]
+        },
+        "recentReports": {
+          "data": [
+            {
+              "code": "FxTestReport0001",
+              "title": "Barrow Deeps clear",
+              "startTime": 1797732000000,
+              "zone": {
+                "id": 3003,
+                "name": "The Barrow Deeps"
+              },
+              "fights": [
+                {
+                  "encounterID": 3483,
+                  "startTime": 600000
+                },
+                {
+                  "encounterID": 0,
+                  "startTime": 1200000
+                },
+                {
+                  "encounterID": 3488,
+                  "startTime": 1800000
+                }
+              ]
+            },
+            {
+              "code": "FxTestReport0002",
+              "title": "Hyjal",
+              "startTime": 1797645600000,
+              "zone": {
+                "id": 3002,
+                "name": "Hyjal Summit"
+              },
+              "fights": [
+                {
+                  "encounterID": 3337,
+                  "startTime": 900000
+                },
+                {
+                  "encounterID": 3338,
+                  "startTime": 2700000
+                }
+              ]
+            },
+            {
+              "code": "FxTestReport0003",
+              "title": "Ony",
+              "startTime": 1797472800000,
+              "zone": {
+                "id": 3001,
+                "name": "Onyxia's Lair"
+              },
+              "fights": [
+                {
+                  "encounterID": 251084,
+                  "startTime": 300000
+                }
+              ]
+            },
+            {
+              "code": "FxTestReport0004",
+              "title": "Dungeon night",
+              "startTime": 1797386400000,
+              "zone": {
+                "id": 3000,
+                "name": "Dungeons"
+              },
+              "fights": [
+                {
+                  "encounterID": 10329,
+                  "startTime": 60000
+                },
+                {
+                  "encounterID": 10239,
+                  "startTime": 1800000
+                }
+              ]
+            },
+            {
+              "code": "FxTestReport0005",
+              "title": "Hyjal",
+              "startTime": 1797040800000,
+              "zone": {
+                "id": 3002,
+                "name": "Hyjal Summit"
+              },
+              "fights": [
+                {
+                  "encounterID": 3337,
+                  "startTime": 1200000
+                },
+                {
+                  "encounterID": 3349,
+                  "startTime": 3000000
+                }
+              ]
+            },
+            {
+              "code": "FxTestReport0006",
+              "title": "Ony",
+              "startTime": 1796868000000,
+              "zone": {
+                "id": 3001,
+                "name": "Onyxia's Lair"
+              },
+              "fights": [
+                {
+                  "encounterID": 251084,
+                  "startTime": 480000
+                }
+              ]
+            },
+            {
+              "code": "FxTestReport0007",
+              "title": "Unlisted",
+              "startTime": 1796695200000,
+              "zone": null,
+              "fights": []
+            },
+            {
+              "code": "FxTestReport0008",
+              "title": "Hyjal",
+              "startTime": 1796436000000,
+              "zone": {
+                "id": 3002,
+                "name": "Hyjal Summit"
+              },
+              "fights": [
+                {
+                  "encounterID": 3337,
+                  "startTime": 1500000
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

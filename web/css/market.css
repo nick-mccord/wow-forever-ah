@@ -1,0 +1,14 @@
+/* #/market */
+.mk-tiles { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.mk-tile .v { font-size: 22px; }
+.mk-tile .mk-sub { font-size: 12px; margin: 2px 0 6px; min-height: 16px; }
+.mk-tile .spark { display: block; }
+.mk-charts, .mk-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+.mk-split > *, .mk-charts > * { min-width: 0; }
+@media (max-width: 1250px) { .mk-charts, .mk-split { grid-template-columns: 1fr; } }
+.mk-bar { display: inline-block; width: 70px; height: 6px; margin-right: 8px; vertical-align: middle; background: var(--panel2); border-radius: 3px; overflow: hidden; }
+.mk-bar i { display: block; height: 100%; border-radius: 3px; }
+.mk-bar i.cap { background: #e0b04a; }
+.mk-bar i.vol { background: #5fcf7a; }
+.tone-legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 14px 0 -4px; font-size: 12px; color: var(--muted); }
+.tone-legend i { display: inline-block; width: 14px; height: 0; border-top: 2px dashed; margin-right: 6px; vertical-align: middle; }

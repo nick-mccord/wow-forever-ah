@@ -1,0 +1,17 @@
+data/
+*.sqlite*
+node_modules/
+.env
+.env.*
+!.env.example
+research/ui-screens/
+research/security-*/
+research/*.jsonl
+config.local.json
+
+# local tool state
+.claude/
+addon/ForeverAH/Data.lua
+dist/
+.DS_Store
+*.local.txt

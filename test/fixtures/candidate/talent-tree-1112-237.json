@@ -1,0 +1,1354 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/data/wow/talent-tree/1112/playable-specialization/237?namespace=static-1.60.1_70399-forever-us"
+    }
+  },
+  "id": 1112,
+  "playable_class": {
+    "key": {
+      "href": "https://us.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Mage",
+    "id": 8
+  },
+  "playable_specialization": {
+    "key": {
+      "href": "https://us.api.blizzard.com/data/wow/playable-specialization/237?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Arcane",
+    "id": 237
+  },
+  "name": "Arcane",
+  "media": {
+    "key": {
+      "href": "https://us.api.blizzard.com/data/wow/media/talent-tree/1112/playable-specialization/237?namespace=static-1.60.1_70399-forever-us"
+    }
+  },
+  "spec_talent_nodes": [
+    {
+      "id": 105815,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135345?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Wand Specialization",
+              "id": 135345
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/6057?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Wand Specialization",
+                "id": 6057
+              },
+              "description": "Increases your damage with Wands by 13%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135345?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Wand Specialization",
+              "id": 135345
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/6057?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Wand Specialization",
+                "id": 6057
+              },
+              "description": "Increases your damage with Wands by 25%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 1,
+      "display_col": 1,
+      "raw_position_x": 1020,
+      "raw_position_y": 2130
+    },
+    {
+      "id": 105813,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135343?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Channeling",
+              "id": 135343
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11237?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Channeling",
+                "id": 11237
+              },
+              "description": "Gives your Arcane Missiles spell a 20% chance and your Arcane Blast and Arcane Wrath spells a 14% chance to not lose casting time when you take damage.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135343?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Channeling",
+              "id": 135343
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11237?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Channeling",
+                "id": 11237
+              },
+              "description": "Gives your Arcane Missiles spell a 40% chance and your Arcane Blast and Arcane Wrath spells a 28% chance to not lose casting time when you take damage.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135343?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Channeling",
+              "id": 135343
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11237?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Channeling",
+                "id": 11237
+              },
+              "description": "Gives your Arcane Missiles spell a 60% chance and your Arcane Blast and Arcane Wrath spells a 42% chance to not lose casting time when you take damage.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 4,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135343?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Channeling",
+              "id": 135343
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11237?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Channeling",
+                "id": 11237
+              },
+              "description": "Gives your Arcane Missiles spell a 80% chance and your Arcane Blast and Arcane Wrath spells a 56% chance to not lose casting time when you take damage.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 5,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135343?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Channeling",
+              "id": 135343
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11237?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Channeling",
+                "id": 11237
+              },
+              "description": "Gives your Arcane Missiles spell a 100% chance and your Arcane Blast and Arcane Wrath spells a 70% chance to not lose casting time when you take damage.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 1,
+      "display_col": 2,
+      "raw_position_x": 1620,
+      "raw_position_y": 2130
+    },
+    {
+      "id": 105802,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135332?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Resilience",
+              "id": 135332
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/28574?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Resilience",
+                "id": 28574
+              },
+              "description": "Increases your Armor by an amount equal to 25% of your Intellect.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135332?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Resilience",
+              "id": 135332
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/28574?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Resilience",
+                "id": 28574
+              },
+              "description": "Increases your Armor by an amount equal to 50% of your Intellect.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135332?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Resilience",
+              "id": 135332
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/28574?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Resilience",
+                "id": 28574
+              },
+              "description": "Increases your Armor by an amount equal to 75% of your Intellect.",
+              "cast_time": "Passive"
+            }
+          }
+        }
+      ],
+      "display_row": 1,
+      "display_col": 3,
+      "raw_position_x": 2220,
+      "raw_position_y": 2130
+    },
+    {
+      "id": 105812,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135342?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Subtlety",
+              "id": 135342
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11210?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Subtlety",
+                "id": 11210
+              },
+              "description": "Reduces your target's resistance to all your spells by 8 and reduces the threat caused by your Arcane spells by 15%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135342?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Subtlety",
+              "id": 135342
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11210?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Subtlety",
+                "id": 11210
+              },
+              "description": "Reduces your target's resistance to all your spells by 15 and reduces the threat caused by your Arcane spells by 30%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 2,
+      "display_col": 1,
+      "raw_position_x": 1020,
+      "raw_position_y": 2730
+    },
+    {
+      "id": 105811,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135341?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magic Absorption",
+              "id": 135341
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/29441?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Magic Absorption",
+                "id": 29441
+              },
+              "description": "Increases all your resistances by 5 and causes all spells you fully resist to restore 1% of your total mana. Cannot trigger more often than 1 time per sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135341?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magic Absorption",
+              "id": 135341
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/29441?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Magic Absorption",
+                "id": 29441
+              },
+              "description": "Increases all your resistances by 10 and causes all spells you fully resist to restore 2% of your total mana. Cannot trigger more often than 1 time per sec.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 2,
+      "display_col": 2,
+      "raw_position_x": 1620,
+      "raw_position_y": 2730
+    },
+    {
+      "id": 105810,
+      "unlocks": [
+        105803
+      ],
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135340?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Concentration",
+              "id": 135340
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11213?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Concentration",
+                "id": 11213
+              },
+              "description": "Gives you a 2% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135340?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Concentration",
+              "id": 135340
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11213?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Concentration",
+                "id": 11213
+              },
+              "description": "Gives you a 4% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135340?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Concentration",
+              "id": 135340
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11213?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Concentration",
+                "id": 11213
+              },
+              "description": "Gives you a 6% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 4,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135340?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Concentration",
+              "id": 135340
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11213?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Concentration",
+                "id": 11213
+              },
+              "description": "Gives you a 8% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 5,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135340?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Concentration",
+              "id": 135340
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11213?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Concentration",
+                "id": 11213
+              },
+              "description": "Gives you a 10% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 2,
+      "display_col": 3,
+      "raw_position_x": 2220,
+      "raw_position_y": 2730
+    },
+    {
+      "id": 105809,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135339?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Missile Barrage",
+              "id": 135339
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/400588?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Missile Barrage",
+                "id": 400588
+              },
+              "description": "Gives your Arcane Blast spell a 20% chance, and your Arcane Wrath, Fireball, Frostbolt, and Frostfire Bolt spells a 10% chance to reduce the channeled duration of your next Arcane Missiles spell by 50%, reduce the Mana cost by 100%, and missiles fire every 0.5 sec.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135339?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Missile Barrage",
+              "id": 135339
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/400588?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Missile Barrage",
+                "id": 400588
+              },
+              "description": "Gives your Arcane Blast spell a 40% chance, and your Arcane Wrath, Fireball, Frostbolt, and Frostfire Bolt spells a 20% chance to reduce the channeled duration of your next Arcane Missiles spell by 50%, reduce the Mana cost by 100%, and missiles fire every 0.5 sec.",
+              "cast_time": "Passive"
+            }
+          }
+        }
+      ],
+      "display_row": 2,
+      "display_col": 4,
+      "raw_position_x": 2820,
+      "raw_position_y": 2730
+    },
+    {
+      "id": 105808,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135338?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Geometry",
+              "id": 135338
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11247?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Geometry",
+                "id": 11247
+              },
+              "description": "Increases the range of your Arcane spells by 3 yards.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135338?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Geometry",
+              "id": 135338
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11247?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Geometry",
+                "id": 11247
+              },
+              "description": "Increases the range of your Arcane spells by 6 yards.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 3,
+      "display_col": 1,
+      "raw_position_x": 1020,
+      "raw_position_y": 3330
+    },
+    {
+      "id": 105807,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135337?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Impact",
+              "id": 135337
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11242?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Impact",
+                "id": 11242
+              },
+              "description": "Increases the critical strike chance of your Arcane spells by 2%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135337?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Impact",
+              "id": 135337
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11242?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Impact",
+                "id": 11242
+              },
+              "description": "Increases the critical strike chance of your Arcane spells by 4%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135337?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Impact",
+              "id": 135337
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11242?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Impact",
+                "id": 11242
+              },
+              "description": "Increases the critical strike chance of your Arcane spells by 6%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 3,
+      "display_col": 2,
+      "raw_position_x": 1620,
+      "raw_position_y": 3330
+    },
+    {
+      "id": 105806,
+      "unlocks": [
+        113627
+      ],
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135336?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Blast",
+              "id": 135336
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/400574?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Blast",
+                "id": 400574
+              },
+              "description": "Blasts the target with energy, dealing 168 to 185 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+              "cast_time": "1.5 sec cast",
+              "power_cost": "182 Mana",
+              "range": "30 yd range"
+            }
+          }
+        }
+      ],
+      "display_row": 3,
+      "display_col": 4,
+      "raw_position_x": 2820,
+      "raw_position_y": 3330
+    },
+    {
+      "id": 105805,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135335?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Shielding",
+              "id": 135335
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11252?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Shielding",
+                "id": 11252
+              },
+              "description": "Decreases the Mana lost per point of damage taken when your Mana Shield spell is active by 17% and increases the resistances granted by your Mage Armor spell by 25%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135335?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Shielding",
+              "id": 135335
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11252?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Shielding",
+                "id": 11252
+              },
+              "description": "Decreases the Mana lost per point of damage taken when your Mana Shield spell is active by 33% and increases the resistances granted by your Mage Armor spell by 50%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 4,
+      "display_col": 1,
+      "raw_position_x": 1020,
+      "raw_position_y": 3930
+    },
+    {
+      "id": 105804,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135334?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Counterspell",
+              "id": 135334
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11255?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Counterspell",
+                "id": 11255
+              },
+              "description": "Your Counterspell also Silences the target for 2 sec.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135334?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Improved Counterspell",
+              "id": 135334
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11255?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Improved Counterspell",
+                "id": 11255
+              },
+              "description": "Your Counterspell also Silences the target for 4 sec.",
+              "cast_time": "Passive"
+            }
+          }
+        }
+      ],
+      "display_row": 4,
+      "display_col": 2,
+      "raw_position_x": 1620,
+      "raw_position_y": 3930
+    },
+    {
+      "id": 105803,
+      "locked_by": [
+        105810
+      ],
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135333?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Meditation",
+              "id": 135333
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/18462?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Meditation",
+                "id": 18462
+              },
+              "description": "Allows 17% of your Mana regeneration to continue while casting.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135333?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Meditation",
+              "id": 135333
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/18462?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Meditation",
+                "id": 18462
+              },
+              "description": "Allows 33% of your Mana regeneration to continue while casting.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135333?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Meditation",
+              "id": 135333
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/18462?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Meditation",
+                "id": 18462
+              },
+              "description": "Allows 50% of your Mana regeneration to continue while casting.",
+              "cast_time": "Passive"
+            }
+          }
+        }
+      ],
+      "display_row": 4,
+      "display_col": 3,
+      "raw_position_x": 2220,
+      "raw_position_y": 3930
+    },
+    {
+      "id": 113627,
+      "locked_by": [
+        105806
+      ],
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/145958?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Wrath",
+              "id": 145958
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/1326079?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Wrath",
+                "id": 1326079
+              },
+              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 496 to 494 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+              "cast_time": "3.5 sec cast",
+              "power_cost": "140 Mana",
+              "range": "30 yd range",
+              "cooldown": "6 sec cooldown"
+            }
+          }
+        }
+      ],
+      "display_row": 4,
+      "display_col": 4,
+      "raw_position_x": 2820,
+      "raw_position_y": 3930
+    },
+    {
+      "id": 105801,
+      "unlocks": [
+        105798
+      ],
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135331?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Presence of Mind",
+              "id": 135331
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/12043?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Presence of Mind",
+                "id": 12043
+              },
+              "description": "When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell.",
+              "cast_time": "Instant",
+              "power_cost": null,
+              "cooldown": "3 min cooldown"
+            }
+          }
+        }
+      ],
+      "display_row": 5,
+      "display_col": 2,
+      "raw_position_x": 1620,
+      "raw_position_y": 4530
+    },
+    {
+      "id": 105800,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135330?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Mind",
+              "id": 135330
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11232?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Mind",
+                "id": 11232
+              },
+              "description": "Increases your Intellect by 2% and increases the critical strike damage bonus of your Arcane spells by 20%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135330?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Mind",
+              "id": 135330
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11232?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Mind",
+                "id": 11232
+              },
+              "description": "Increases your Intellect by 4% and increases the critical strike damage bonus of your Arcane spells by 40%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135330?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Mind",
+              "id": 135330
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11232?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Mind",
+                "id": 11232
+              },
+              "description": "Increases your Intellect by 6% and increases the critical strike damage bonus of your Arcane spells by 60%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 4,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135330?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Mind",
+              "id": 135330
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11232?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Mind",
+                "id": 11232
+              },
+              "description": "Increases your Intellect by 8% and increases the critical strike damage bonus of your Arcane spells by 80%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        },
+        {
+          "rank": 5,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135330?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Mind",
+              "id": 135330
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/11232?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Mind",
+                "id": 11232
+              },
+              "description": "Increases your Intellect by 10% and increases the critical strike damage bonus of your Arcane spells by 100%.",
+              "cast_time": "Passive",
+              "power_cost": null
+            }
+          }
+        }
+      ],
+      "display_row": 5,
+      "display_col": 3,
+      "raw_position_x": 2220,
+      "raw_position_y": 4530
+    },
+    {
+      "id": 105799,
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135329?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Instability",
+              "id": 135329
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/15058?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Instability",
+                "id": 15058
+              },
+              "description": "Increases the damage done by your spells by 1% and your critical strike chance by 1%.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135329?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Instability",
+              "id": 135329
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/15058?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Instability",
+                "id": 15058
+              },
+              "description": "Increases the damage done by your spells by 2% and your critical strike chance by 2%.",
+              "cast_time": "Passive"
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135329?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Instability",
+              "id": 135329
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/15058?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Instability",
+                "id": 15058
+              },
+              "description": "Increases the damage done by your spells by 3% and your critical strike chance by 3%.",
+              "cast_time": "Passive"
+            }
+          }
+        }
+      ],
+      "display_row": 6,
+      "display_col": 3,
+      "raw_position_x": 2220,
+      "raw_position_y": 5130
+    },
+    {
+      "id": 105798,
+      "locked_by": [
+        105801
+      ],
+      "node_type": {
+        "id": 0,
+        "type": "ACTIVE"
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "tooltip": {
+            "talent": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/talent/135328?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcane Power",
+              "id": 135328
+            },
+            "spell_tooltip": {
+              "spell": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/spell/12042?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Power",
+                "id": 12042
+              },
+              "description": "For the next 15 sec, your spells deal 30% more damage while costing 30% more mana to cast.",
+              "cast_time": "Instant",
+              "power_cost": null,
+              "cooldown": "3 min cooldown"
+            }
+          }
+        }
+      ],
+      "display_row": 7,
+      "display_col": 2,
+      "raw_position_x": 1620,
+      "raw_position_y": 5730
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forever AH</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/css/rank-craft.css">
+  <link rel="stylesheet" href="/css/item-mob.css">
+  <link rel="stylesheet" href="/css/movers-events.css">
+  <link rel="stylesheet" href="/css/watch.css">
+  <link rel="stylesheet" href="/css/links.css">
+  <link rel="stylesheet" href="/css/market.css">
+  <link rel="stylesheet" href="/css/tooltip.css">
+  <link rel="stylesheet" href="/css/candidate.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#/">Forever AH</a>
+  <nav>
+    <a href="#/" data-nav="rank">Farm ranking</a>
+    <a href="#/crafting" data-nav="crafting">Crafting</a>
+    <a href="#/movers" data-nav="movers">Movers</a>
+    <a href="#/market" data-nav="market">Market</a>
+    <a href="#/events" data-nav="events">Events</a>
+    <a href="#/candidate" data-nav="candidate">Candidate</a>
+  </nav>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search items, recipes, mobs  ( / )" autocomplete="off" spellcheck="false">
+    <ul id="results" hidden></ul>
+  </div>
+  <button type="button" id="fb-open" class="fb-open" title="Send feedback to the site owner">Feedback</button>
+  <span id="status" class="muted"></span>
+</header>
+<main id="app"><p class="muted">Loading…</p></main>
+<div id="tip" hidden></div>
+<footer class="sources"><a href="/addon/ForeverAH.zip" download title="WoW addon: these prices in your item tooltips, plus an AH posting helper. Rebuilt hourly.">ForeverAH addon</a> (prices in your tooltips; unzip into Interface/AddOns, then /reload) · <a href="/addon/ForeverAH-Updater.exe" download title="Windows app: keeps the addon's prices fresh every hour and adds a desktop icon that updates, then starts WoW. Every addon and price update it installs is signed and checked first. The program itself is not code-signed, so Windows SmartScreen will warn: compare its sha256 (next to this link) with the one posted in the guild Discord, then More info, Run anyway.">ForeverAH for Windows</a> (download, double-click, done)<!--updater-sha256--> · Data: <a href="https://community.developer.battle.net/documentation/world-of-warcraft-classic/game-data-apis" target="_blank" rel="noopener noreferrer">Blizzard Game Data API</a> · Drops: <a href="https://github.com/valcheffnet/DropTables" target="_blank" rel="noopener noreferrer">Forever Drop Tables</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>) · Item sources: <a href="https://foreverdb.net" target="_blank" rel="noopener noreferrer">Data from ForeverDB.net</a> (<a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer">GPL-3.0</a>) · <a href="https://www.wowhead.com/forever" target="_blank" rel="noopener noreferrer">Wowhead</a></footer>
+<script type="module" src="/main.js"></script>
+</body>
+</html>

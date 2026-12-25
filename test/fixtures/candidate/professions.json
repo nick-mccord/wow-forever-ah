@@ -1,0 +1,153 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson/professions?namespace=profile-forever-us"
+    }
+  },
+  "character": {
+    "key": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson?namespace=profile-forever-us"
+    },
+    "name": "Testy",
+    "id": 1000001,
+    "surname": "Testerson",
+    "slug": "testy-testerson"
+  },
+  "primaries": [
+    {
+      "profession": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/profession/197?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Tailoring",
+        "id": 197
+      },
+      "tiers": [
+        {
+          "skill_points": 280,
+          "max_skill_points": 300,
+          "tier": {
+            "name": "Tailoring",
+            "id": 2950
+          },
+          "known_recipes": [
+            {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/recipe/900301?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Bolt of Runecloth",
+              "id": 900301
+            },
+            {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/recipe/900302?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Runecloth Bag",
+              "id": 900302
+            },
+            {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/recipe/900303?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Runecloth Robe",
+              "id": 900303
+            },
+            {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/recipe/900304?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Frostweave Gloves",
+              "id": 900304
+            },
+            {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/recipe/900305?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mooncloth",
+              "id": 900305
+            },
+            {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/recipe/900306?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Felcloth Hood",
+              "id": 900306
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profession": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/profession/333?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Enchanting",
+        "id": 333
+      },
+      "tiers": [
+        {
+          "skill_points": 225,
+          "max_skill_points": 300,
+          "tier": {
+            "name": "Enchanting",
+            "id": 2951
+          },
+          "known_recipes": [
+            {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/recipe/900311?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Bracer - Lesser Intellect",
+              "id": 900311
+            },
+            {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/recipe/900312?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Chest - Greater Mana",
+              "id": 900312
+            },
+            {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/recipe/900313?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Lesser Magic Wand",
+              "id": 900313
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "secondaries": [
+    {
+      "profession": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/profession/356?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Fishing",
+        "id": 356
+      },
+      "tiers": [
+        {
+          "skill_points": 150,
+          "max_skill_points": 225,
+          "tier": {
+            "name": "Fishing",
+            "id": 2943
+          },
+          "known_recipes": [
+            {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/recipe/900321?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Fishing Basics",
+              "id": 900321
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+/* Lane-owned styles: candidate scouting page. */
+.cand-head { display: flex; gap: 14px; align-items: center; }
+.cand-head .sub { margin-bottom: 0; }
+.cand-avatar { width: 72px; height: 72px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel2); }
+.pill.faction-horde { color: #ef6b6b; border-color: #6a2c2c; } .pill.faction-alliance { color: #6aa6ff; border-color: #2c4a6a; }
+.cand-small { font-size: 12px; }
+.cand-green { color: #1eff00; }
+.cand-trees { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.cand-tree-h { font-weight: 600; margin-bottom: 4px; }
+.cand-trees ul, .cand-more ul { margin: 0; padding-left: 16px; font-size: 12.5px; }
+.cand-trees li { cursor: help; }
+.cand-statgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+.cand-statgroup table, .pd-list table, .cand-two table, .cand-more table, .cand-zone table { width: 100%; font-size: 13px; }
+.cand-two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cand-bar { display: inline-block; width: 100px; height: 6px; background: var(--panel2); border-radius: 3px; overflow: hidden; vertical-align: middle; }
+.cand-bar i { display: block; height: 100%; background: var(--accent); }
+.cand-more { margin-bottom: 8px; }
+.cand-more summary { cursor: pointer; }
+.cand-zone { margin-bottom: 10px; }
+.cand-zone .pill { margin: 0 8px 0 4px; }
+.cand-links { margin-top: 8px; }
+@media (max-width: 760px) { .cand-two, .cand-trees { grid-template-columns: 1fr; } }
+
+/* Equipment: WoW character window. Square icons, quality-coloured borders, render in the middle. */
+.pd-wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* sheet centred, gear list below */
+.pd-wrap > .pd { justify-self: center; width: min(100%, 560px); }
+.pd { display: grid; grid-template-columns: auto 1fr auto; grid-template-rows: auto auto; gap: 6px 10px; padding: 10px; background: radial-gradient(ellipse at 50% 40%, #1c2433 0%, var(--panel) 70%); }
+.pd-col { display: flex; flex-direction: column; gap: 6px; }
+.pd-center { position: relative; display: flex; align-items: center; justify-content: center; min-width: 0; min-height: 300px; overflow: hidden; }
+/* The 1600x1200 render has wide empty margins: fill the column height and crop the sides. */
+.pd-render { position: absolute; left: 50%; top: 52%; height: 125%; width: auto; max-width: none; transform: translate(-50%, -50%); pointer-events: none; }
+.pd-norender { font-size: 12px; }
+.pd-bottom { grid-column: 1 / -1; display: flex; justify-content: center; gap: 6px; }
+.pd-slot { --qc: var(--q1); position: relative; width: 48px; height: 48px; padding: 0; border: 2px solid var(--qc); border-radius: 5px; background: #0b0e13; cursor: help; box-shadow: 0 0 6px color-mix(in srgb, var(--qc) 35%, transparent); }
+.pd-slot img { display: block; width: 100%; height: 100%; border-radius: 3px; }
+.pd-slot:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pd-slot.empty { --qc: var(--line); box-shadow: none; opacity: .45; display: flex; align-items: center; justify-content: center; font-size: 9px; color: var(--muted); text-align: center; cursor: default; }
+.pd-slot.q0 { --qc: var(--q0); } .pd-slot.q1 { --qc: var(--q1); } .pd-slot.q2 { --qc: var(--q2); } .pd-slot.q3 { --qc: var(--q3); } .pd-slot.q4 { --qc: var(--q4); } .pd-slot.q5 { --qc: var(--q5); } .pd-slot.q6, .pd-slot.q7 { --qc: var(--q6); }
+.pd-ilvl { position: absolute; right: 1px; bottom: 0; font-size: 10.5px; font-weight: 700; color: #fff; text-shadow: 0 0 2px #000, 0 0 2px #000, 0 0 3px #000; line-height: 1.1; }
+.pd-mini { display: inline-block; width: 20px; height: 20px; border: 1px solid currentColor; border-radius: 3px; vertical-align: middle; cursor: help; }
+.pd-mini img { display: block; width: 100%; height: 100%; }
+.pd-list td { vertical-align: middle; }
+/* Talents: three trees side by side, tier/column grid as in game. */
+.tt-toggle { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+.tt-toggle .btn { background: var(--panel2); color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 5px 12px; cursor: pointer; }
+.tt-toggle .btn.on { color: var(--text); border-color: var(--accent); }
+.tt-trees { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.tt-tree { padding: 0 0 10px; overflow: hidden; }
+.tt-head { padding: 7px 10px; margin-bottom: 10px; font-weight: 600; color: #fff; background: linear-gradient(90deg, color-mix(in srgb, var(--cc) 55%, #000) 0%, transparent 100%); border-bottom: 1px solid color-mix(in srgb, var(--cc) 60%, transparent); }
+.tt-head b { float: right; }
+.tt-grid { display: grid; gap: 10px; justify-content: center; }
+.tt-node { position: relative; width: 40px; height: 40px; padding: 0; border: 2px solid #3a3f48; border-radius: 5px; background: #0b0e13; cursor: help; }
+.tt-node img { display: block; width: 100%; height: 100%; border-radius: 3px; }
+.tt-node.off img { filter: grayscale(1) brightness(.45); }
+.tt-node.part { border-color: #1eff00; }
+.tt-node.max { border-color: #ffd100; }
+.tt-node:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tt-rank { position: absolute; right: -6px; bottom: -7px; padding: 0 3px; font-size: 10px; font-weight: 700; line-height: 14px; border-radius: 3px; background: #000; color: #9aa0a8; border: 1px solid #3a3f48; }
+.tt-node.part .tt-rank { color: #1eff00; border-color: #1eff00; } .tt-node.max .tt-rank { color: #ffd100; border-color: #ffd100; }
+/* (sheet is always centred above the list; no breakpoint needed) */
+@media (max-width: 900px) { .tt-trees { grid-template-columns: 1fr; } }
+.tt-group[hidden] { display: none; }
+/* Warcraft Logs: DPS / Healing toggle and the per-raid lockout line. */
+.cand-metric { margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
+.cand-raidweek { float: right; font-weight: 400; font-size: 12.5px; }
+.cand-lock { padding: 1px 7px; border-radius: 9px; border: 1px solid var(--line); }
+.cand-lock.locked { color: #ffd100; border-color: #7a6400; }
+.cand-lock.not-locked { color: #1eff00; border-color: #1f6b14; }
+.cand-lock.none { color: var(--muted); }
+.cand-empty { margin-top: 14px; max-width: 640px; }
+.cand-empty kbd { padding: 0 5px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel2); font-size: 12px; }
+/* Fastest kill and best DPS/HPS against the boss median (boss-medians.ts). */
+.mb-great { color: var(--up); font-weight: 700; } .mb-good { color: var(--up); } .mb-fair { color: var(--accent); } .mb-poor { color: var(--down); }
+td.mb-great, td.mb-good, td.mb-fair, td.mb-poor { cursor: help; }

@@ -1,0 +1,10 @@
+# CurseForge / BigWigs packager metadata. Only used if addon/ is ever pushed as its own repository with packager
+# hooks; today the CurseForge build is the zip from `bun addon-package.ts`, uploaded by hand (docs/addon.md).
+package-as: ForeverAH
+
+# The packager copies the repo root into the package folder; the addon itself lives in ForeverAH/.
+move-folders:
+  ForeverAH/ForeverAH: ForeverAH
+
+ignore:
+  - .pkgmeta

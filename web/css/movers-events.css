@@ -1,0 +1,35 @@
+/* Lane-owned styles: movers-events pages. */
+header #status { max-width: 340px; }
+#status.fresh-ok { color: var(--muted); }
+#status.fresh-warn { color: #fbbf24; }
+#status.fresh-stale { color: #f87171; font-weight: 600; }
+@media (max-width: 1000px) { header { flex-wrap: wrap; row-gap: 6px; } header #status { display: block; flex-basis: 100%; max-width: none; min-width: 0; margin-left: 0; text-align: left; } }
+
+.subtabs { display: flex; gap: 4px; margin: 6px 0 10px; border-bottom: 1px solid var(--line); }
+.subtabs button { background: none; border: none; border-bottom: 2px solid transparent; color: var(--muted); padding: 6px 14px; cursor: pointer; font-size: 14px; }
+.subtabs button.on { color: var(--text); border-bottom-color: var(--accent); }
+
+/* Up/Down side by side from 1100px, stacked below. Columns are flexible (min-width 0), never a fixed 580. */
+.mv-split { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+@media (min-width: 1100px) { .mv-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+/* No overflow here: a scroll container traps the sticky header, whose page offset (--hdr) then pushed it
+   over row 1. A table too wide for its column scrolls inside its own .tablewrap (ui/sortable.js). */
+.mv-split > div { min-width: 0; }
+table.mvt { font-size: 12.5px; }
+table.mvt th, table.mvt td { padding: 5px 6px; }
+.sparkcell { line-height: 0; }
+.pill.few { margin-left: 4px; }
+
+.evtable td { padding: 4px 8px; }
+.evtable .evnotes { max-width: 280px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.evseries td { background: rgba(251, 191, 36, 0.05); }
+.evform .rep { display: flex; }
+.evform .until[hidden] { display: none; }
+.shockdot { color: var(--accent); font-size: 10px; cursor: help; }
+table.mvt td.nowrap, table.mvt td.num { white-space: nowrap; }
+.sublist { margin: 0; line-height: 1.2; } table.mvt td.num { white-space: normal; } table.mvt td.num .money { white-space: nowrap; }
+.rclist { margin-top: 4px; font-size: 12px; }
+.rclist summary { cursor: pointer; color: var(--accent); }
+.rclist .rcprof { margin: 6px 0 2px; font-weight: 600; }
+.rclist ul { margin: 0; padding-left: 16px; max-height: 320px; overflow-y: auto; }
+.rcpill { color: #93c5fd; border-color: #1e3a5f; }

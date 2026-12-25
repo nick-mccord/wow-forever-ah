@@ -1,0 +1,605 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson/specializations?namespace=profile-forever-us"
+    }
+  },
+  "character": {
+    "key": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson?namespace=profile-forever-us"
+    },
+    "name": "Testy",
+    "id": 1000001,
+    "surname": "Testerson",
+    "slug": "testy-testerson"
+  },
+  "specialization_groups": [
+    {
+      "is_active": true,
+      "specializations": [
+        {
+          "specialization": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/playable-specialization/237?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Arcane",
+            "id": 237
+          },
+          "talents": [
+            {
+              "talent": {
+                "name": "Arcane Concentration",
+                "id": 135340
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Arcane Concentration",
+                  "id": 11213
+                },
+                "description": "Gives you a 10% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 5
+            },
+            {
+              "talent": {
+                "name": "Arcane Subtlety",
+                "id": 135342
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Arcane Subtlety",
+                  "id": 11210
+                },
+                "description": "Reduces your target's resistance to all your spells by 15 and reduces the threat caused by your Arcane spells by 30%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 2
+            },
+            {
+              "talent": {
+                "name": "Arcane Impact",
+                "id": 135337
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Arcane Impact",
+                  "id": 11242
+                },
+                "description": "Increases the critical strike chance of your Arcane spells by 6%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Arcane Meditation",
+                "id": 135333
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Arcane Meditation",
+                  "id": 18462
+                },
+                "description": "Allows 50% of your Mana regeneration to continue while casting.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Arcane Mind",
+                "id": 135330
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Arcane Mind",
+                  "id": 11232
+                },
+                "description": "Increases your Intellect by 10% and increases the critical strike damage bonus of your Arcane spells by 100%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 5
+            },
+            {
+              "talent": {
+                "name": "Arcane Resilience",
+                "id": 135332
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Arcane Resilience",
+                  "id": 28574
+                },
+                "description": "Increases your Armor by an amount equal to 75% of your Intellect.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            }
+          ],
+          "specialization_name": "Arcane",
+          "spent_points": 21
+        },
+        {
+          "specialization": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/playable-specialization/8?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Fire",
+            "id": 8
+          },
+          "talents": [
+            {
+              "talent": {
+                "name": "Incineration",
+                "id": 135326
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Incineration",
+                  "id": 18459
+                },
+                "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 10%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 5
+            },
+            {
+              "talent": {
+                "name": "Ignite",
+                "id": 135324
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Ignite",
+                  "id": 11119
+                },
+                "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 5
+            },
+            {
+              "talent": {
+                "name": "Impact",
+                "id": 135322
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Impact",
+                  "id": 11103
+                },
+                "description": "Gives your Fire spells a 10% chance to stun the target for 2 sec.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Improved Scorch",
+                "id": 135318
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Improved Scorch",
+                  "id": 11095
+                },
+                "description": "Your Scorch spell has a 100% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Master of Elements",
+                "id": 135315
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Master of Elements",
+                  "id": 29074
+                },
+                "description": "Your Fire and Frost critical strikes will refund 30% of their base mana cost.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Critical Mass",
+                "id": 135314
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Critical Mass",
+                  "id": 11115
+                },
+                "description": "Increases the critical strike chance of your Fire spells by 6%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Fire Power",
+                "id": 135312
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Fire Power",
+                  "id": 11124
+                },
+                "description": "Increases the damage done by your Fire spells by 3% per your Fire effects on the target, up to a maximum increase of 12%. Effects which mix multiple schools of magic do not qualify.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Pyroblast",
+                "id": 135320
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Pyroblast",
+                  "id": 11366
+                },
+                "description": "Hurls an immense fiery boulder that causes 461 to 429 Fire damage and an additional 236 Fire damage over 12 sec.",
+                "cast_time": "6 sec cast"
+              },
+              "talent_rank": 1
+            },
+            {
+              "talent": {
+                "name": "Blast Wave",
+                "id": 135313
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Blast Wave",
+                  "id": 11113
+                },
+                "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 193 to 222 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+                "cast_time": "Instant"
+              },
+              "talent_rank": 1
+            },
+            {
+              "talent": {
+                "name": "Burning Soul",
+                "id": 135319
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Burning Soul",
+                  "id": 11083
+                },
+                "description": "Gives your Fire spells a 47% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 20%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 2
+            },
+            {
+              "talent": {
+                "name": "Combustion",
+                "id": 135311
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Combustion",
+                  "id": 11129
+                },
+                "description": "When activated, this spell causes each of your Fire damage spell hits to increase your critical strike chance with Fire damage spells by 10%.  This effect lasts until you have caused 3 non-periodic critical strikes with Fire spells.",
+                "cast_time": "Instant"
+              },
+              "talent_rank": 1
+            }
+          ],
+          "specialization_name": "Fire",
+          "spent_points": 30
+        }
+      ]
+    },
+    {
+      "is_active": false,
+      "specializations": [
+        {
+          "specialization": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/playable-specialization/8?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Fire",
+            "id": 8
+          },
+          "talents": [
+            {
+              "talent": {
+                "name": "Incineration",
+                "id": 135326
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Incineration",
+                  "id": 18459
+                },
+                "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 10%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 5
+            },
+            {
+              "talent": {
+                "name": "Improved Fire Blast",
+                "id": 135327
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Improved Fire Blast",
+                  "id": 11078
+                },
+                "description": "Reduces the cooldown of your Fire Blast spell by 2 sec and increases its range by 15 yards.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 2
+            },
+            {
+              "talent": {
+                "name": "Impact",
+                "id": 135322
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Impact",
+                  "id": 11103
+                },
+                "description": "Gives your Fire spells a 10% chance to stun the target for 2 sec.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Pyroblast",
+                "id": 135320
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Pyroblast",
+                  "id": 11366
+                },
+                "description": "Hurls an immense fiery boulder that causes 461 to 429 Fire damage and an additional 236 Fire damage over 12 sec.",
+                "cast_time": "6 sec cast"
+              },
+              "talent_rank": 1
+            }
+          ],
+          "specialization_name": "Fire",
+          "spent_points": 11
+        },
+        {
+          "specialization": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/playable-specialization/6?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Frost",
+            "id": 6
+          },
+          "talents": [
+            {
+              "talent": {
+                "name": "Improved Frostbolt",
+                "id": 135309
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Improved Frostbolt",
+                  "id": 11070
+                },
+                "description": "Reduces the casting time of your Frostbolt spell by 0.5 sec.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 5
+            },
+            {
+              "talent": {
+                "name": "Ice Shards",
+                "id": 135307
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Ice Shards",
+                  "id": 11207
+                },
+                "description": "Increases the critical strike damage bonus of your Frost spells by 100%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 5
+            },
+            {
+              "talent": {
+                "name": "Frostbite",
+                "id": 135304
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Frostbite",
+                  "id": 11071
+                },
+                "description": "Gives your Chill effects a 15% chance to Freeze the target for 5 sec.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Improved Frost Nova",
+                "id": 135305
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Improved Frost Nova",
+                  "id": 11165
+                },
+                "description": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 2
+            },
+            {
+              "talent": {
+                "name": "Permafrost",
+                "id": 135306
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Permafrost",
+                  "id": 11175
+                },
+                "description": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Frost Channeling",
+                "id": 135302
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Frost Channeling",
+                  "id": 11160
+                },
+                "description": "Reduces the mana cost of your Frost spells by 15% and reduces the threat caused by your Frost spells by 30%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Improved Blizzard",
+                "id": 135301
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Improved Blizzard",
+                  "id": 11185
+                },
+                "description": "Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 40% for 1.5 sec.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Arctic Reach",
+                "id": 135300
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Arctic Reach",
+                  "id": 16757
+                },
+                "description": "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 20%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 2
+            },
+            {
+              "talent": {
+                "name": "Ice Block",
+                "id": 135299
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Ice Block",
+                  "id": 11958
+                },
+                "description": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
+                "cast_time": "Instant"
+              },
+              "talent_rank": 1
+            },
+            {
+              "talent": {
+                "name": "Shatter",
+                "id": 135298
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Shatter",
+                  "id": 11170
+                },
+                "description": "Increases the critical strike chance of all your spells against Frozen targets by 50%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Improved Cone of Cold",
+                "id": 135295
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Improved Cone of Cold",
+                  "id": 11190
+                },
+                "description": "Increases the damage dealt by your Cone of Cold spell by 35%.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 3
+            },
+            {
+              "talent": {
+                "name": "Cold Snap",
+                "id": 135296
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Cold Snap",
+                  "id": 12472
+                },
+                "description": "Finishes the remaining cooldown on all your other Frost spells.",
+                "cast_time": "Instant"
+              },
+              "talent_rank": 1
+            },
+            {
+              "talent": {
+                "name": "Winter's Chill",
+                "id": 135293
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Winter's Chill",
+                  "id": 11180
+                },
+                "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
+                "cast_time": "Passive"
+              },
+              "talent_rank": 5
+            },
+            {
+              "talent": {
+                "name": "Ice Barrier",
+                "id": 135292
+              },
+              "spell_tooltip": {
+                "spell": {
+                  "name": "Ice Barrier",
+                  "id": 11426
+                },
+                "description": "Shield yourself, absorbing 570 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+                "cast_time": "Instant"
+              },
+              "talent_rank": 1
+            }
+          ],
+          "specialization_name": "Frost",
+          "spent_points": 40
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson/collections/pets?namespace=profile-forever-us"
+    }
+  },
+  "pets": [
+    {
+      "species": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/pet/901?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Black Tabby Cat",
+        "id": 901
+      },
+      "level": 1,
+      "quality": {
+        "type": "COMMON",
+        "name": "Common"
+      },
+      "stats": {
+        "breed_id": 0,
+        "health": 100,
+        "power": 0,
+        "speed": 0
+      },
+      "creature_display": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/creature-display/950?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 950
+      },
+      "id": 900101
+    },
+    {
+      "species": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/pet/902?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Prairie Dog",
+        "id": 902
+      },
+      "level": 1,
+      "quality": {
+        "type": "COMMON",
+        "name": "Common"
+      },
+      "stats": {
+        "breed_id": 0,
+        "health": 100,
+        "power": 0,
+        "speed": 0
+      },
+      "creature_display": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/creature-display/951?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 951
+      },
+      "id": 900102
+    },
+    {
+      "species": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/pet/903?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Mechanical Squirrel",
+        "id": 903
+      },
+      "level": 1,
+      "quality": {
+        "type": "COMMON",
+        "name": "Common"
+      },
+      "stats": {
+        "breed_id": 0,
+        "health": 100,
+        "power": 0,
+        "speed": 0
+      },
+      "creature_display": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/creature-display/952?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 952
+      },
+      "id": 900103
+    },
+    {
+      "species": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/pet/904?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Hyacinth Macaw",
+        "id": 904
+      },
+      "level": 1,
+      "quality": {
+        "type": "COMMON",
+        "name": "Common"
+      },
+      "stats": {
+        "breed_id": 0,
+        "health": 100,
+        "power": 0,
+        "speed": 0
+      },
+      "creature_display": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/creature-display/953?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 953
+      },
+      "id": 900104
+    }
+  ],
+  "unlocked_battle_pet_slots": 0
+}

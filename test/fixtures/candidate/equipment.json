@@ -1,0 +1,2685 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson/equipment?namespace=profile-forever-us"
+    }
+  },
+  "character": {
+    "key": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson?namespace=profile-forever-us"
+    },
+    "name": "Testy",
+    "id": 1000001,
+    "surname": "Testerson",
+    "slug": "testy-testerson"
+  },
+  "equipped_items": [
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/16686?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 16686
+      },
+      "slot": {
+        "type": "HEAD",
+        "name": "Head"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Magister's Crown",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/16686?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 16686
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Cloth",
+        "id": 1
+      },
+      "inventory_type": {
+        "type": "HEAD",
+        "name": "Head"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "armor": {
+        "value": 70,
+        "display": {
+          "display_string": "70 Armor",
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "INTELLECT",
+            "name": "Intellect"
+          },
+          "value": 20,
+          "display": {
+            "display_string": "+20 Intellect",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPIRIT",
+            "name": "Spirit"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Spirit",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPELL_POWER",
+            "name": "Spell Power"
+          },
+          "value": 12,
+          "is_equip_bonus": true,
+          "display": {
+            "display_string": "+12 Spell Power",
+            "color": {
+              "r": 0,
+              "g": 255,
+              "b": 0,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 17686,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "76",
+          "copper": "86"
+        }
+      },
+      "requirements": {
+        "playable_classes": {
+          "links": [
+            {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mage",
+              "id": 8
+            }
+          ],
+          "display_string": "Classes: Mage"
+        },
+        "level": {
+          "value": 57,
+          "display_string": "Requires Level 57"
+        }
+      },
+      "set": {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/181?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Magister's Regalia",
+          "id": 181
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16682?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Boots",
+              "id": 16682
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16683?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Bindings",
+              "id": 16683
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16684?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Gloves",
+              "id": 16684
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16685?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Belt",
+              "id": 16685
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16686?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Crown",
+              "id": 16686
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16687?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Leggings",
+              "id": 16687
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Robes",
+              "id": 16688
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16689?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Mantle",
+              "id": 16689
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "Set: +200 Armor.",
+            "required_count": 2,
+            "is_active": true
+          },
+          {
+            "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 20.",
+            "required_count": 4,
+            "is_active": true
+          },
+          {
+            "display_string": "Set: Increases your chance to critically hit with spells by 1%.",
+            "required_count": 6
+          },
+          {
+            "display_string": "Set: Reduces the mana cost of your Arcane spells by 5%.",
+            "required_count": 8
+          }
+        ],
+        "display_string": "Magister's Regalia (5/8)"
+      },
+      "durability": {
+        "value": 50,
+        "display_string": "Durability 50 / 50"
+      }
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/18723?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 18723
+      },
+      "slot": {
+        "type": "NECK",
+        "name": "Neck"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Animated Chain Necklace",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/18723?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 18723
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Miscellaneous",
+        "id": 0
+      },
+      "inventory_type": {
+        "type": "NECK",
+        "name": "Neck"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 7,
+          "display": {
+            "display_string": "+7 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPELL_POWER",
+            "name": "Spell Power"
+          },
+          "value": 14,
+          "is_equip_bonus": true,
+          "display": {
+            "display_string": "+14 Spell Power",
+            "color": {
+              "r": 0,
+              "g": 255,
+              "b": 0,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 20000,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "2",
+          "silver": "0",
+          "copper": "0"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 56,
+          "display_string": "Requires Level 56"
+        }
+      },
+      "is_subclass_hidden": true
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/16689?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 16689
+      },
+      "slot": {
+        "type": "SHOULDER",
+        "name": "Shoulders"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Magister's Mantle",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/16689?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 16689
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Cloth",
+        "id": 1
+      },
+      "inventory_type": {
+        "type": "SHOULDER",
+        "name": "Shoulder"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "armor": {
+        "value": 60,
+        "display": {
+          "display_string": "60 Armor",
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "INTELLECT",
+            "name": "Intellect"
+          },
+          "value": 15,
+          "display": {
+            "display_string": "+15 Intellect",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 8,
+          "display": {
+            "display_string": "+8 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPIRIT",
+            "name": "Spirit"
+          },
+          "value": 8,
+          "display": {
+            "display_string": "+8 Spirit",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 17689,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "76",
+          "copper": "89"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 55,
+          "display_string": "Requires Level 55"
+        }
+      },
+      "set": {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/181?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Magister's Regalia",
+          "id": 181
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16682?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Boots",
+              "id": 16682
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16683?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Bindings",
+              "id": 16683
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16684?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Gloves",
+              "id": 16684
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16685?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Belt",
+              "id": 16685
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16686?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Crown",
+              "id": 16686
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16687?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Leggings",
+              "id": 16687
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Robes",
+              "id": 16688
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16689?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Mantle",
+              "id": 16689
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "Set: +200 Armor.",
+            "required_count": 2,
+            "is_active": true
+          },
+          {
+            "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 20.",
+            "required_count": 4,
+            "is_active": true
+          },
+          {
+            "display_string": "Set: Increases your chance to critically hit with spells by 1%.",
+            "required_count": 6
+          },
+          {
+            "display_string": "Set: Reduces the mana cost of your Arcane spells by 5%.",
+            "required_count": 8
+          }
+        ],
+        "display_string": "Magister's Regalia (5/8)"
+      },
+      "durability": {
+        "value": 40,
+        "display_string": "Durability 40 / 40"
+      }
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/2575?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 2575
+      },
+      "slot": {
+        "type": "SHIRT",
+        "name": "Shirt"
+      },
+      "quantity": 1,
+      "context": 3,
+      "quality": {
+        "type": "COMMON",
+        "name": "Common"
+      },
+      "name": "Red Linen Shirt",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/2575?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 2575
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Miscellaneous",
+        "id": 0
+      },
+      "inventory_type": {
+        "type": "BODY",
+        "name": "Shirt"
+      },
+      "sell_price": {
+        "value": 25,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "0",
+          "silver": "0",
+          "copper": "25"
+        }
+      },
+      "is_subclass_hidden": true
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 16688
+      },
+      "slot": {
+        "type": "CHEST",
+        "name": "Chest"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Magister's Robes",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/16688?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 16688
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Cloth",
+        "id": 1
+      },
+      "inventory_type": {
+        "type": "ROBE",
+        "name": "Chest"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "armor": {
+        "value": 90,
+        "display": {
+          "display_string": "90 Armor",
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "INTELLECT",
+            "name": "Intellect"
+          },
+          "value": 22,
+          "display": {
+            "display_string": "+22 Intellect",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPIRIT",
+            "name": "Spirit"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Spirit",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 17688,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "76",
+          "copper": "88"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 55,
+          "display_string": "Requires Level 55"
+        }
+      },
+      "set": {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/181?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Magister's Regalia",
+          "id": 181
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16682?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Boots",
+              "id": 16682
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16683?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Bindings",
+              "id": 16683
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16684?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Gloves",
+              "id": 16684
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16685?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Belt",
+              "id": 16685
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16686?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Crown",
+              "id": 16686
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16687?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Leggings",
+              "id": 16687
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Robes",
+              "id": 16688
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16689?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Mantle",
+              "id": 16689
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "Set: +200 Armor.",
+            "required_count": 2,
+            "is_active": true
+          },
+          {
+            "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 20.",
+            "required_count": 4,
+            "is_active": true
+          },
+          {
+            "display_string": "Set: Increases your chance to critically hit with spells by 1%.",
+            "required_count": 6
+          },
+          {
+            "display_string": "Set: Reduces the mana cost of your Arcane spells by 5%.",
+            "required_count": 8
+          }
+        ],
+        "display_string": "Magister's Regalia (5/8)"
+      },
+      "durability": {
+        "value": 80,
+        "display_string": "Durability 80 / 80"
+      },
+      "enchantments": [
+        {
+          "display_string": "Enchanted: +4 All Stats",
+          "enchantment_id": 1891,
+          "enchantment_slot": {
+            "id": 0,
+            "type": "PERMANENT"
+          }
+        }
+      ]
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/11662?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 11662
+      },
+      "slot": {
+        "type": "WAIST",
+        "name": "Waist"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Ban'thok Sash",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/11662?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 11662
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Cloth",
+        "id": 1
+      },
+      "inventory_type": {
+        "type": "WAIST",
+        "name": "Waist"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "armor": {
+        "value": 45,
+        "display": {
+          "display_string": "45 Armor",
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "INTELLECT",
+            "name": "Intellect"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Intellect",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPELL_POWER",
+            "name": "Spell Power"
+          },
+          "value": 8,
+          "is_equip_bonus": true,
+          "display": {
+            "display_string": "+8 Spell Power",
+            "color": {
+              "r": 0,
+              "g": 255,
+              "b": 0,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 12662,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "26",
+          "copper": "62"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 55,
+          "display_string": "Requires Level 55"
+        }
+      },
+      "durability": {
+        "value": 40,
+        "display_string": "Durability 40 / 40"
+      }
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/13170?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 13170
+      },
+      "slot": {
+        "type": "LEGS",
+        "name": "Legs"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Skyshroud Leggings",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/13170?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 13170
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Cloth",
+        "id": 1
+      },
+      "inventory_type": {
+        "type": "LEGS",
+        "name": "Legs"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "armor": {
+        "value": 75,
+        "display": {
+          "display_string": "75 Armor",
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "INTELLECT",
+            "name": "Intellect"
+          },
+          "value": 20,
+          "display": {
+            "display_string": "+20 Intellect",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 15,
+          "display": {
+            "display_string": "+15 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPIRIT",
+            "name": "Spirit"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Spirit",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "CRIT_RATING",
+            "name": "Critical Strike"
+          },
+          "value": 1,
+          "is_equip_bonus": true,
+          "display": {
+            "display_string": "+1 Critical Strike",
+            "color": {
+              "r": 0,
+              "g": 255,
+              "b": 0,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 14170,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "41",
+          "copper": "70"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 55,
+          "display_string": "Requires Level 55"
+        }
+      },
+      "durability": {
+        "value": 65,
+        "display_string": "Durability 65 / 65"
+      }
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/16682?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 16682
+      },
+      "slot": {
+        "type": "FEET",
+        "name": "Feet"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Magister's Boots",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/16682?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 16682
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Cloth",
+        "id": 1
+      },
+      "inventory_type": {
+        "type": "FEET",
+        "name": "Feet"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "armor": {
+        "value": 50,
+        "display": {
+          "display_string": "50 Armor",
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "INTELLECT",
+            "name": "Intellect"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Intellect",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPIRIT",
+            "name": "Spirit"
+          },
+          "value": 5,
+          "display": {
+            "display_string": "+5 Spirit",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 17682,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "76",
+          "copper": "82"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 55,
+          "display_string": "Requires Level 55"
+        }
+      },
+      "set": {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/181?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Magister's Regalia",
+          "id": 181
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16682?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Boots",
+              "id": 16682
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16683?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Bindings",
+              "id": 16683
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16684?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Gloves",
+              "id": 16684
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16685?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Belt",
+              "id": 16685
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16686?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Crown",
+              "id": 16686
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16687?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Leggings",
+              "id": 16687
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Robes",
+              "id": 16688
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16689?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Mantle",
+              "id": 16689
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "Set: +200 Armor.",
+            "required_count": 2,
+            "is_active": true
+          },
+          {
+            "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 20.",
+            "required_count": 4,
+            "is_active": true
+          },
+          {
+            "display_string": "Set: Increases your chance to critically hit with spells by 1%.",
+            "required_count": 6
+          },
+          {
+            "display_string": "Set: Reduces the mana cost of your Arcane spells by 5%.",
+            "required_count": 8
+          }
+        ],
+        "display_string": "Magister's Regalia (5/8)"
+      },
+      "durability": {
+        "value": 40,
+        "display_string": "Durability 40 / 40"
+      },
+      "enchantments": [
+        {
+          "display_string": "Enchanted: +7 Stamina",
+          "enchantment_id": 1887,
+          "enchantment_slot": {
+            "id": 0,
+            "type": "PERMANENT"
+          }
+        }
+      ]
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/11766?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 11766
+      },
+      "slot": {
+        "type": "WRIST",
+        "name": "Wrist"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Flameweave Cuffs",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/11766?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 11766
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Cloth",
+        "id": 1
+      },
+      "inventory_type": {
+        "type": "WRIST",
+        "name": "Wrist"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "armor": {
+        "value": 35,
+        "display": {
+          "display_string": "35 Armor",
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "INTELLECT",
+            "name": "Intellect"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Intellect",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 5,
+          "display": {
+            "display_string": "+5 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPELL_POWER",
+            "name": "Spell Power"
+          },
+          "value": 5,
+          "is_equip_bonus": true,
+          "display": {
+            "display_string": "+5 Spell Power",
+            "color": {
+              "r": 0,
+              "g": 255,
+              "b": 0,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 12766,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "27",
+          "copper": "66"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 55,
+          "display_string": "Requires Level 55"
+        }
+      },
+      "durability": {
+        "value": 30,
+        "display_string": "Durability 30 / 30"
+      }
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/16684?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 16684
+      },
+      "slot": {
+        "type": "HANDS",
+        "name": "Hands"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Magister's Gloves",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/16684?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 16684
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Cloth",
+        "id": 1
+      },
+      "inventory_type": {
+        "type": "HAND",
+        "name": "Hands"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "armor": {
+        "value": 45,
+        "display": {
+          "display_string": "45 Armor",
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "INTELLECT",
+            "name": "Intellect"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Intellect",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 5,
+          "display": {
+            "display_string": "+5 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPIRIT",
+            "name": "Spirit"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Spirit",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 17684,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "76",
+          "copper": "84"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 55,
+          "display_string": "Requires Level 55"
+        }
+      },
+      "set": {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/181?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Magister's Regalia",
+          "id": 181
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16682?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Boots",
+              "id": 16682
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16683?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Bindings",
+              "id": 16683
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16684?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Gloves",
+              "id": 16684
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16685?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Belt",
+              "id": 16685
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16686?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Crown",
+              "id": 16686
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16687?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Leggings",
+              "id": 16687
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Robes",
+              "id": 16688
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16689?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Mantle",
+              "id": 16689
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "Set: +200 Armor.",
+            "required_count": 2,
+            "is_active": true
+          },
+          {
+            "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 20.",
+            "required_count": 4,
+            "is_active": true
+          },
+          {
+            "display_string": "Set: Increases your chance to critically hit with spells by 1%.",
+            "required_count": 6
+          },
+          {
+            "display_string": "Set: Reduces the mana cost of your Arcane spells by 5%.",
+            "required_count": 8
+          }
+        ],
+        "display_string": "Magister's Regalia (5/8)"
+      },
+      "durability": {
+        "value": 40,
+        "display_string": "Durability 40 / 40"
+      }
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/13001?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 13001
+      },
+      "slot": {
+        "type": "FINGER_1",
+        "name": "Ring 1"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Maiden's Circle",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/13001?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 13001
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Miscellaneous",
+        "id": 0
+      },
+      "inventory_type": {
+        "type": "FINGER",
+        "name": "Finger"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "unique_equipped": "Unique-Equipped",
+      "stats": [
+        {
+          "type": {
+            "type": "INTELLECT",
+            "name": "Intellect"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Intellect",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPELL_POWER",
+            "name": "Spell Power"
+          },
+          "value": 10,
+          "is_equip_bonus": true,
+          "display": {
+            "display_string": "+10 Spell Power",
+            "color": {
+              "r": 0,
+              "g": 255,
+              "b": 0,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 15000,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "50",
+          "copper": "0"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 56,
+          "display_string": "Requires Level 56"
+        }
+      },
+      "is_subclass_hidden": true
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/942?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 942
+      },
+      "slot": {
+        "type": "FINGER_2",
+        "name": "Ring 2"
+      },
+      "quantity": 1,
+      "context": 3,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Freezing Band",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/942?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 942
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Miscellaneous",
+        "id": 0
+      },
+      "inventory_type": {
+        "type": "FINGER",
+        "name": "Finger"
+      },
+      "binding": {
+        "type": "ON_EQUIP",
+        "name": "Binds when equipped"
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 5,
+          "display": {
+            "display_string": "+5 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "FROST_RESISTANCE",
+            "name": "Frost Resistance"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Frost Resistance",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 12000,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "20",
+          "copper": "0"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 50,
+          "display_string": "Requires Level 50"
+        }
+      },
+      "is_subclass_hidden": true
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/12930?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 12930
+      },
+      "slot": {
+        "type": "TRINKET_1",
+        "name": "Trinket 1"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Briarwood Reed",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/12930?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 12930
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Miscellaneous",
+        "id": 0
+      },
+      "inventory_type": {
+        "type": "TRINKET",
+        "name": "Trinket"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "spells": [
+        {
+          "spell": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/spell/900201?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Briarwood Focus",
+            "id": 900201
+          },
+          "description": "Equip: Increases damage and healing done by magical spells and effects by up to 20."
+        }
+      ],
+      "sell_price": {
+        "value": 18000,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "80",
+          "copper": "0"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 55,
+          "display_string": "Requires Level 55"
+        }
+      },
+      "is_subclass_hidden": true
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/11832?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 11832
+      },
+      "slot": {
+        "type": "TRINKET_2",
+        "name": "Trinket 2"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Burst of Knowledge",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/11832?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 11832
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Miscellaneous",
+        "id": 0
+      },
+      "inventory_type": {
+        "type": "TRINKET",
+        "name": "Trinket"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "unique_equipped": "Unique-Equipped",
+      "spells": [
+        {
+          "spell": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/spell/900202?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Knowledge Burst",
+            "id": 900202
+          },
+          "description": "Use: Reduces the mana cost of your spells by 100 for 10 sec. (5 Min Cooldown)"
+        }
+      ],
+      "description": "Test fixture flavour text.",
+      "is_subclass_hidden": true
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/13386?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 13386
+      },
+      "slot": {
+        "type": "BACK",
+        "name": "Back"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Archivist Cape",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/13386?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 13386
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Cloth",
+        "id": 1
+      },
+      "inventory_type": {
+        "type": "CLOAK",
+        "name": "Back"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "armor": {
+        "value": 40,
+        "display": {
+          "display_string": "40 Armor",
+          "color": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1
+          }
+        }
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "INTELLECT",
+            "name": "Intellect"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Intellect",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 5,
+          "display": {
+            "display_string": "+5 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPELL_POWER",
+            "name": "Spell Power"
+          },
+          "value": 5,
+          "is_equip_bonus": true,
+          "display": {
+            "display_string": "+5 Spell Power",
+            "color": {
+              "r": 0,
+              "g": 255,
+              "b": 0,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 14000,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "40",
+          "copper": "0"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 55,
+          "display_string": "Requires Level 55"
+        }
+      },
+      "is_subclass_hidden": true
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/18534?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 18534
+      },
+      "slot": {
+        "type": "MAIN_HAND",
+        "name": "Main Hand"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Rod of the Ogre Magi",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/18534?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 18534
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Weapon",
+        "id": 2
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/10?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Staff",
+        "id": 10
+      },
+      "inventory_type": {
+        "type": "TWOHWEAPON",
+        "name": "Two-Hand"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "weapon": {
+        "damage": {
+          "min_value": 100,
+          "max_value": 150,
+          "display_string": "100 - 150 Damage",
+          "damage_class": {
+            "type": "PHYSICAL",
+            "name": "Physical"
+          }
+        },
+        "attack_speed": {
+          "value": 3200,
+          "display_string": "Speed 3.20"
+        },
+        "dps": {
+          "value": 39.0625,
+          "display_string": "(39.1 damage per second)"
+        }
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "INTELLECT",
+            "name": "Intellect"
+          },
+          "value": 20,
+          "display": {
+            "display_string": "+20 Intellect",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 20,
+          "display": {
+            "display_string": "+20 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPIRIT",
+            "name": "Spirit"
+          },
+          "value": 10,
+          "display": {
+            "display_string": "+10 Spirit",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        {
+          "type": {
+            "type": "SPELL_POWER",
+            "name": "Spell Power"
+          },
+          "value": 20,
+          "is_equip_bonus": true,
+          "display": {
+            "display_string": "+20 Spell Power",
+            "color": {
+              "r": 0,
+              "g": 255,
+              "b": 0,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 40000,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "4",
+          "silver": "0",
+          "copper": "0"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 56,
+          "display_string": "Requires Level 56"
+        }
+      },
+      "durability": {
+        "value": 100,
+        "display_string": "Durability 100 / 100"
+      },
+      "enchantments": [
+        {
+          "display_string": "Enchanted: +30 Spell Power",
+          "enchantment_id": 2504,
+          "enchantment_slot": {
+            "id": 0,
+            "type": "PERMANENT"
+          }
+        }
+      ]
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/13396?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 13396
+      },
+      "slot": {
+        "type": "RANGED",
+        "name": "Ranged"
+      },
+      "quantity": 1,
+      "context": 5,
+      "quality": {
+        "type": "RARE",
+        "name": "Rare"
+      },
+      "name": "Skul's Ghastly Touch",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/13396?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 13396
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Weapon",
+        "id": 2
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/19?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Wand",
+        "id": 19
+      },
+      "inventory_type": {
+        "type": "RANGEDRIGHT",
+        "name": "Ranged"
+      },
+      "binding": {
+        "type": "ON_ACQUIRE",
+        "name": "Binds when picked up"
+      },
+      "weapon": {
+        "damage": {
+          "min_value": 50,
+          "max_value": 90,
+          "display_string": "50 - 90 Damage",
+          "damage_class": {
+            "type": "SHADOW",
+            "name": "Shadow"
+          }
+        },
+        "attack_speed": {
+          "value": 1500,
+          "display_string": "Speed 1.50"
+        },
+        "dps": {
+          "value": 46.666666666666664,
+          "display_string": "(46.7 damage per second)"
+        }
+      },
+      "stats": [
+        {
+          "type": {
+            "type": "STAMINA",
+            "name": "Stamina"
+          },
+          "value": 5,
+          "display": {
+            "display_string": "+5 Stamina",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        }
+      ],
+      "sell_price": {
+        "value": 16000,
+        "display_strings": {
+          "header": "Sell Price:",
+          "gold": "1",
+          "silver": "60",
+          "copper": "0"
+        }
+      },
+      "requirements": {
+        "level": {
+          "value": 55,
+          "display_string": "Requires Level 55"
+        }
+      },
+      "durability": {
+        "value": 65,
+        "display_string": "Durability 65 / 65"
+      }
+    },
+    {
+      "item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/23192?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 23192
+      },
+      "slot": {
+        "type": "TABARD",
+        "name": "Tabard"
+      },
+      "quantity": 1,
+      "context": 3,
+      "quality": {
+        "type": "COMMON",
+        "name": "Common"
+      },
+      "name": "Tabard of the Scarlet Crusade",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/item/23192?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 23192
+      },
+      "item_class": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Armor",
+        "id": 4
+      },
+      "item_subclass": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Miscellaneous",
+        "id": 0
+      },
+      "inventory_type": {
+        "type": "TABARD",
+        "name": "Tabard"
+      },
+      "is_subclass_hidden": true
+    }
+  ],
+  "equipped_item_sets": [
+    {
+      "item_set": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item-set/181?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Magister's Regalia",
+        "id": 181
+      },
+      "items": [
+        {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/16682?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Magister's Boots",
+            "id": 16682
+          },
+          "is_equipped": true
+        },
+        {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/16683?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Magister's Bindings",
+            "id": 16683
+          }
+        },
+        {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/16684?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Magister's Gloves",
+            "id": 16684
+          },
+          "is_equipped": true
+        },
+        {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/16685?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Magister's Belt",
+            "id": 16685
+          }
+        },
+        {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/16686?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Magister's Crown",
+            "id": 16686
+          },
+          "is_equipped": true
+        },
+        {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/16687?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Magister's Leggings",
+            "id": 16687
+          }
+        },
+        {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Magister's Robes",
+            "id": 16688
+          },
+          "is_equipped": true
+        },
+        {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/16689?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Magister's Mantle",
+            "id": 16689
+          },
+          "is_equipped": true
+        }
+      ],
+      "effects": [
+        {
+          "display_string": "Set: +200 Armor.",
+          "required_count": 2,
+          "is_active": true
+        },
+        {
+          "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 20.",
+          "required_count": 4,
+          "is_active": true
+        },
+        {
+          "display_string": "Set: Increases your chance to critically hit with spells by 1%.",
+          "required_count": 6
+        },
+        {
+          "display_string": "Set: Reduces the mana cost of your Arcane spells by 5%.",
+          "required_count": 8
+        }
+      ],
+      "display_string": "Magister's Regalia (5/8)"
+    }
+  ]
+}

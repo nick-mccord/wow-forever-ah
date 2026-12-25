@@ -1,0 +1,23 @@
+{
+  "name": "wow-forever-ah",
+  "version": "0.1.0",
+  "private": true,
+  "author": "nick-mccord",
+  "license": "MIT",
+  "repository": "github:nick-mccord/wow-forever-ah",
+  "type": "module",
+  "description": "Auction-house tracker for WoW Classic: Forever — hourly snapshots, price history, rankings and a web UI.",
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "serve": "bun serve.ts",
+    "snapshot": "bun snapshot.ts",
+    "rank": "bun rank.ts",
+    "build:updater": "bun updater/build.ts"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/bun": "1.3.5",
+    "typescript": "5.9.3"
+  }
+}

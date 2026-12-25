@@ -1,0 +1,184 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson/statistics?namespace=profile-forever-us"
+    }
+  },
+  "health": 4000,
+  "power": 6000,
+  "power_type": {
+    "key": {
+      "href": "https://us.api.blizzard.com/data/wow/power-type/0?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Mana",
+    "id": 0
+  },
+  "speed": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "strength": {
+    "base": 30,
+    "effective": 30
+  },
+  "agility": {
+    "base": 40,
+    "effective": 40
+  },
+  "intellect": {
+    "base": 120,
+    "effective": 300
+  },
+  "stamina": {
+    "base": 50,
+    "effective": 200
+  },
+  "melee_crit": {
+    "rating_bonus": 0,
+    "value": 5,
+    "rating_normalized": 0
+  },
+  "melee_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "mastery": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "bonus_armor": 200,
+  "lifesteal": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "versatility": 0,
+  "versatility_damage_done_bonus": 0,
+  "versatility_healing_done_bonus": 0,
+  "versatility_damage_taken_bonus": 0,
+  "avoidance": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "attack_power": 20,
+  "main_hand_damage_min": 100,
+  "main_hand_damage_max": 150,
+  "main_hand_speed": 3.2,
+  "main_hand_dps": 40,
+  "off_hand_damage_min": 0,
+  "off_hand_damage_max": 0,
+  "off_hand_speed": 2,
+  "off_hand_dps": 0,
+  "spell_power": 400,
+  "spell_penetration": 0,
+  "spell_crit": {
+    "rating_bonus": 2,
+    "value": 10,
+    "rating_normalized": 20
+  },
+  "mana_regen": 100,
+  "mana_regen_combat": 30,
+  "armor": {
+    "base": 100,
+    "effective": 900
+  },
+  "dodge": {
+    "rating_bonus": 0,
+    "value": 3,
+    "rating_normalized": 0
+  },
+  "parry": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "block": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "ranged_crit": {
+    "rating_bonus": 0,
+    "value": 5,
+    "rating_normalized": 0
+  },
+  "ranged_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "spell_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "spirit": {
+    "base": 120,
+    "effective": 180
+  },
+  "defense": {
+    "base": 300,
+    "effective": 300
+  },
+  "fire_resistance": {
+    "base": 0,
+    "effective": 10
+  },
+  "shadow_resistance": {
+    "base": 10,
+    "effective": 10
+  },
+  "nature_resistance": {
+    "base": 0,
+    "effective": 0
+  },
+  "arcane_resistance": {
+    "base": 0,
+    "effective": 5
+  },
+  "frost_resistance": {
+    "base": 0,
+    "effective": 20
+  },
+  "movement_speed": 100,
+  "ranged_attack_power": 0,
+  "ranged_damage_min": 50,
+  "ranged_damage_max": 90,
+  "expertise": 0,
+  "off_hand_expertise": 0,
+  "armor_penetration": 0,
+  "spell_healing": 400,
+  "melee_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "off_hand_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "ranged_hit": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "spell_hit": {
+    "rating_bonus": 2,
+    "value": 2,
+    "rating_normalized": 20
+  },
+  "character": {
+    "key": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/testy-testerson?namespace=profile-forever-us"
+    },
+    "name": "Testy",
+    "id": 1000001,
+    "surname": "Testerson",
+    "slug": "testy-testerson"
+  }
+}

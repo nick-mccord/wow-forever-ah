@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ESNext"],
+    "types": ["bun"],
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": false,
+    "resolveJsonModule": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "allowJs": true,
+    "checkJs": false
+  },
+  "include": ["*.ts", "lib/**/*.ts", "test/**/*.ts", "deploy/**/*.ts", "updater/**/*.ts"],
+  "exclude": ["node_modules", "web", "data", "research"]
+}
