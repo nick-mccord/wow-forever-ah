@@ -140,3 +140,17 @@ export function mergeForeverDb(loot: ParsedLoot, gear: SourceRow[]): SourceRow[]
   const have = new Set(loot.rows.map(place));
   return [...loot.rows, ...gear.filter((r) => !r.instance || !have.has(place(r)))];
 }
+
+/** Item names from GearSources.lua's gfItemText ("id(base36)|name|..."). ForeverDB lists Forever's own items (new raid,
+ *  dungeon and trash gear) that the community item list doesn't have yet, so this fills names the AH would otherwise
+ *  show as bare ids. */
+export function parseGearNames(text: string): Map<number, string> {
+  const start = text.indexOf("ns.gfItemText = [==["), end = text.indexOf("]==]", start);
+  const names = new Map<number, string>();
+  if (start < 0 || end < 0) return names;
+  for (const m of text.slice(start, end).matchAll(/^([0-9a-z]+)\|([^|\n]+)\|/gm)) {
+    const id = parseInt(m[1], 36), name = m[2].trim();
+    if (id > 0 && name) names.set(id, name);
+  }
+  return names;
+}

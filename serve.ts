@@ -310,7 +310,7 @@ function apiIndex() {
   const ids = db.query(`SELECT DISTINCT item_id FROM item_prices ip JOIN snapshots s ON s.id = ip.snapshot_id WHERE s.house_id = ?1
     UNION SELECT DISTINCT item_id FROM item_how WHERE house_id = ?1 UNION SELECT DISTINCT item_id FROM drops`).all(HOUSE) as { item_id: number }[];
   const p = pricing();
-  const items = ids.filter((r) => r.item_id !== 0).map((r) => [r.item_id, p.items.get(r.item_id)?.name ?? `item ${r.item_id}`, meta.get(r.item_id)?.quality ?? 1]);
+  const items = ids.filter((r) => r.item_id !== 0).map((r) => [r.item_id, p.items.get(r.item_id)?.name ?? `item ${r.item_id}`, qualityOf(r.item_id)]);
   const mobs = (db.query("SELECT source, MAX(zone) AS zone FROM drops GROUP BY source").all() as { source: string; zone: string | null }[]).map((m) => [m.source, m.zone]);
   const recipes = (db.query("SELECT recipe_id, name, item_id, profession FROM recipes").all() as { recipe_id: number; name: string; item_id: number; profession: string }[])
     .map((r) => [r.recipe_id, r.name, r.item_id, r.profession, qualityOf(r.item_id)]);
@@ -353,7 +353,7 @@ function apiRank(u: URL) {
       const was = prev?.byRank.get(r.source);
       const s = r.best.itemId != null ? sp?.get(r.best.itemId) : undefined;
       return {
-        ...r, ...(r.kind === "dungeon" ? { npcId: null, mapId: null, zoneAreaId: null } : linkIds(r.source)), bestQuality: r.best.itemId != null ? meta.get(r.best.itemId)?.quality ?? 1 : null,
+        ...r, ...(r.kind === "dungeon" ? { npcId: null, mapId: null, zoneAreaId: null } : linkIds(r.source)), bestQuality: r.best.itemId != null ? qualityOf(r.best.itemId) : null,
         ...(r.best.itemId != null ? { bestAhNow: p.now.get(r.best.itemId) ?? null, bestAnomaly: p.anomaly.get(r.best.itemId) ?? null } : { bestAhNow: null, bestAnomaly: null }),
         rank: i + 1, prevRank: was?.rank ?? null, prevPerHour: was?.perHour ?? null, prevPerKill: was?.perKill ?? null,
         ...(sp ? { bestSpark: { ...sparkFields(s), soldPerDay: s?.soldPerDay ?? null, listings: s?.listings ?? null } } : {}),
@@ -497,7 +497,7 @@ function apiItem(id: number, po: PricingOpts = {}) {
   const kind = history.at(-1)?.kind ?? null;
   const qty = defaultQty(kind);
   const w = watchOf(db, id);
-  return { id, name: it?.name ?? `item ${id}`, watched: PUBLIC ? false : !!w, watchTarget: PUBLIC ? null : w?.target ?? null, vendor: it?.vendor_sell ?? 0, meta: m ?? null, value: val, ...ahFields(p, id), suspect, current, history, droppedBy,
+  return { id, name: it?.name ?? `item ${id}`, watched: PUBLIC ? false : !!w, watchTarget: PUBLIC ? null : w?.target ?? null, vendor: it?.vendor_sell ?? 0, meta: m ?? (it?.quality != null ? { quality: it.quality, item_class: it.item_class ?? null, subclass: null, item_level: it.item_level ?? null, required_level: null, wowhead: null } : null), value: val, ...ahFields(p, id), suspect, current, history, droppedBy,
     sell: apiSell(id, qty), defaultQty: qty, kind, events: loadEvents(db), eventOccurrences: itemOccurrences(history), coverage: coverage(id, history), ...craftingFor(id, po) };
 }
 
@@ -614,7 +614,7 @@ function apiMob(source: string) {
   if (!d.drops.length) return null;
   const sp = sparksFor(db, HOUSE, d.drops.map((x) => x.item_id), "24h");
   const ids = linkIds(source);
-  return { ...d, ...ids, drops: d.drops.map((x) => ({ ...x, ...ids, quality: meta.get(x.item_id)?.quality ?? 1, ...sparkFields(sp.get(x.item_id)) })) };
+  return { ...d, ...ids, drops: d.drops.map((x) => ({ ...x, ...ids, quality: qualityOf(x.item_id), ...sparkFields(sp.get(x.item_id)) })) };
 }
 
 /**
@@ -660,7 +660,7 @@ function apiMovers(u: URL) {
       if (!po.includeSuspect && it && suspectReason(it, Math.max(r.p0, r.p1), P.sold7.get(r.item_id))) continue;
       const f = flagsFor(r.item_id, kind);
       if (!flagMatch(f, flag)) continue;
-      rows.push({ ...r, ...f, kind, name: pricing().items.get(r.item_id)?.name ?? `item ${r.item_id}`, quality: meta.get(r.item_id)?.quality ?? 1, pct: (r.p1 - r.p0) / r.p0 * 100, delta: r.p1 - r.p0,
+      rows.push({ ...r, ...f, kind, name: pricing().items.get(r.item_id)?.name ?? `item ${r.item_id}`, quality: qualityOf(r.item_id), pct: (r.p1 - r.p0) / r.p0 * 100, delta: r.p1 - r.p0,
         score: moverScore(r.p0, r.p1, P.sold7.get(r.item_id) ?? 0) });
     }
   }

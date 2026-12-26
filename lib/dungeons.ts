@@ -265,7 +265,7 @@ export function bindingCandidates(db: Database): number[] {
   return [...ids].sort((a, b) => a - b);
 }
 
-export function putBinding(db: Database, itemId: number, binding: Binding | null, origin: "api" | "tooltip" | "miss") {
+export function putBinding(db: Database, itemId: number, binding: Binding | null, origin: "api" | "tooltip" | "miss" | "wowhead") {
   db.query("INSERT OR REPLACE INTO item_binding (item_id, binding, origin, fetched_at) VALUES (?, ?, ?, ?)").run(itemId, binding, origin, new Date().toISOString());
 }
 
