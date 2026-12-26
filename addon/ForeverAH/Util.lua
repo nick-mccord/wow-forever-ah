@@ -9,11 +9,11 @@ ns.ANOMALY = { [1] = "spike", [2] = "dip", [3] = "thin", [4] = "buyout", [5] = "
 
 -- Plain-words explanation of each anomaly kind (rules: lib/anomaly.ts in the tracker).
 ns.ANOMALY_TEXT = {
-  spike = "Spike: well above its 7-day median, valued at the median",
-  dip = "Dip: well below its 7-day median",
-  thin = "Thin market: few listings, valued at the median",
-  buyout = "Buyout in progress: listings vanishing, price rising",
-  shift = "New price level: high for 2h+, valued at it",
+  spike = "Spike: valued at 7d median",
+  dip = "Dip: far below 7d",
+  thin = "Thin market: valued at 7d median",
+  buyout = "Buyout underway: price rising",
+  shift = "New price level (2h+)",
 }
 
 local function emptyData()

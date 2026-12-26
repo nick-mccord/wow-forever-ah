@@ -120,12 +120,12 @@ The icon is an original design, not any game's logo: a round emblem with a bevel
 
 | Line | Meaning |
 |------|---------|
-| **Market value** | What you'd receive per unit after the 5% AH cut. It follows the current price, except a fresh spike or a thin market, which are held at the 7-day median. It never goes below vendor price. With a stack (bag items), the stack total is shown in brackets. Labels: *(vendor)* means vendoring pays more, or the item has fewer than 3 listings. *(slow seller)* means nothing sold in 7 days, so the value is halved. *(vendor; odd listings)* means the listings look like gold-seller posts, so the value falls back to vendor. |
-| **AH now** | The latest p20 asking price per unit, before the cut, and its % against the 7-day median p20. |
-| **Listings now** | Listings in the latest scan, with estimated units sold per day over the last 7 days. |
-| Anomaly warning | Spike (well above the 7-day median, valued at the median), Dip (well below it), Thin market (few listings, valued at the median), Buyout in progress (listings vanishing while the price rises), or New price level (high for 2h+, valued at it). The rules are in `lib/anomaly.ts`. |
-| **Vendor** | Vendor sell price. Turn it off with `/fah vendor` if your client already shows it. |
-| *ForeverAH: prices 2h old* | Age of the built-in data: the market time of the newest scan in it. |
+| **Sell: AH** / **Sell: vendor** | First line: where the item fetches more. *Sell: AH* shows what you'd net per unit after the 5% cut (a fresh spike or thin market is held at the 7-day median), with the vendor price in brackets. *Sell: vendor* shows the vendor price, with what the AH would net in brackets. For a stack in your bags, `x20=` gives the stack total. Vendor-only items show just *Sell: vendor*. `/fah vendor` hides vendor prices if your client already shows them. |
+| *Slow seller* / *Odd listings* | Nothing sold in 7 days (value halved), or the listings look like gold-seller posts (valued at vendor). |
+| **AH now** | The latest p20 asking price per unit, before the cut, and its change against the 7-day median (`-61% 7d`). |
+| **Listed** | Listings in the latest scan, with estimated units sold per day (`~11/d`). |
+| Anomaly | *Spike* or *Thin market* (valued at the 7-day median), *Dip: far below 7d*, *Buyout underway*, *New price level (2h+)*. |
+| *ForeverAH: 1h old* | Age of the built-in data, counted from Blizzard's auction-house timestamp (it updates about hourly). The desktop updater keeps it fresh; otherwise re-download. |
 
 ## Posting helper
 

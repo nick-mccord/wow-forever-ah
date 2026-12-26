@@ -2,7 +2,7 @@
 ## Title: ForeverAH
 ## Notes: Auction house prices for WoW: Forever in your tooltips, from hourly full AH scans, plus a posting price helper.
 ## Author: nick-mccord
-## Version: 0.1.0
+## Version: 0.2.0
 ## SavedVariables: ForeverAHDB
 ## X-License: MIT
 ## X-Website: https://github.com/nick-mccord/wow-forever-ah
