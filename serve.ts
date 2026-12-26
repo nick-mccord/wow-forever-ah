@@ -1430,8 +1430,8 @@ async function route(req: Request): Promise<Response> {
 
 // ---------- Addon download ----------
 // /addon/ForeverAH.zip: the ForeverAH addon with prices fresh from the database (docs/addon.md), on both copies (a GET,
-// so the guild copy serves it behind the gate). Cached beside the database and rebuilt at most hourly, on request, by a
-// subprocess (addon-package.ts, ~1s), so a build never blocks this server. A stale build waits up to ADDON_WAIT_MS for
+// so the guild copy serves it behind the gate). Cached beside the database and rebuilt on request, by a
+// subprocess (addon-package.ts, ~1s) whenever a newer auction-house snapshot exists, so a build never blocks this server. A stale build waits up to ADDON_WAIT_MS for
 // the rebuild, then is served as-is while the rebuild finishes in the background.
 // The same build writes /addon/Data.lua (just the prices) and /addon/version.json (hashes of both), the desktop
 // updater's lean path: it checks version.json hourly and downloads Data.lua (or the zip, when the code changed) only
@@ -1456,12 +1456,19 @@ function rebuildAddon(): Promise<boolean> {
   return addonBuild;
 }
 // Freshness is keyed on version.json, written last by the build (a data/addon/ from before it existed counts as missing).
-const addonAge = () => { try { return Date.now() - statSync(ADDON_VERSION).mtimeMs; } catch { return null; } };
+// Stale = an auction-house snapshot landed after the last build, so prices reach players on the first updater check
+// after each snapshot instead of up to an hour later (players saw "prices 2h old": the old rule rebuilt only when the
+// build itself was over an hour old). ADDON_MAX_AGE_MS stays as a backstop for code-only changes.
+const addonBuiltAt = () => { try { return statSync(ADDON_VERSION).mtimeMs; } catch { return null; } };
+const latestSnapshotAt = () => {
+  const r = db.query("SELECT MAX(fetched_at) AS t FROM snapshots WHERE house_id = ?").get(HOUSE) as { t: string | null };
+  return r.t ? Date.parse(r.t) : 0;
+};
 async function freshAddon(): Promise<boolean> {
-  const age = addonAge();
-  if (age == null) await rebuildAddon();
-  else if (age > ADDON_MAX_AGE_MS) await Promise.race([rebuildAddon(), Bun.sleep(ADDON_WAIT_MS)]);
-  return addonAge() != null;
+  const built = addonBuiltAt();
+  if (built == null) await rebuildAddon();
+  else if (latestSnapshotAt() > built || Date.now() - built > ADDON_MAX_AGE_MS) await Promise.race([rebuildAddon(), Bun.sleep(ADDON_WAIT_MS)]);
+  return addonBuiltAt() != null;
 }
 const addonMissing = () => json({ error: "The addon download isn't available right now; try again shortly." }, 503);
 async function serveAddon(req: Request, path: string): Promise<Response> {
