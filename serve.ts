@@ -6,6 +6,7 @@
 // UI's own writes (events, watchlist, runs, dungeon clear times, feedback) and what lookups learn (the character
 // index and guild rosters, per-boss parse observations for the candidate page).
 //   bun serve.ts [--port 31350] [--db path/to/other.sqlite] [--no-prewarm] [--public]   (--db is for testing against a copy)
+import { metaCoverage } from "./lib/wowhead-meta";
 import { Database } from "bun:sqlite";
 import { parseArgs } from "node:util";
 import { existsSync, mkdirSync, readdirSync, statSync } from "node:fs";
@@ -250,7 +251,7 @@ const num = (v: string | null, d: number) => (v == null || v === "" || Number.is
 function apiMeta() {
   const s = db.query("SELECT COUNT(*) AS n, MIN(fetched_at) AS first, MAX(fetched_at) AS last, MAX(market_at) AS market FROM snapshots WHERE house_id = ?").get(HOUSE) as { n: number; first: string | null; last: string | null; market: string | null };
   const p = pricing();
-  return { house: HOUSE, ruleset: cfg.rulesetName ?? null, faction: cfg.faction ?? null, timeZone: zone(), snapshots: s.n, firstSnapshot: s.first, lastSnapshot: s.last, marketAt: s.market, ahPriced: p.ah.size, public: PUBLIC, ...status(s.market, s.last) };
+  return { house: HOUSE, itemMeta: metaCoverage(db), ruleset: cfg.rulesetName ?? null, faction: cfg.faction ?? null, timeZone: zone(), snapshots: s.n, firstSnapshot: s.first, lastSnapshot: s.last, marketAt: s.market, ahPriced: p.ah.size, public: PUBLIC, ...status(s.market, s.last) };
 }
 
 // Blizzard publishes about hourly (~:29-:32 UTC, drifting a few seconds later each hour). POLL_MINUTES are the minutes
